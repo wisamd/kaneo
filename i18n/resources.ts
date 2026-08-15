@@ -3,6 +3,7 @@ import elGR from "./el-GR.json";
 import enUS from "./en-US.json";
 import esES from "./es-ES.json";
 import frFR from "./fr-FR.json";
+import heIL from "./he-IL.json";
 import hiIN from "./hi-IN.json";
 import idID from "./id-ID.json";
 import itIT from "./it-IT.json";
@@ -25,6 +26,7 @@ export const supportedLocales = [
   "es-ES",
   "fr-FR",
   "hi-IN",
+  "he-IL",
   "id-ID",
   "it-IT",
   "ko-KR",
@@ -48,6 +50,7 @@ export const resources = {
   "el-GR": elGR,
   "fr-FR": frFR,
   "hi-IN": hiIN,
+  "he-IL": heIL,
   "id-ID": idID,
   "it-IT": itIT,
   "es-ES": esES,
