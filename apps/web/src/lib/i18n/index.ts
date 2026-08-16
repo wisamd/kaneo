@@ -11,6 +11,14 @@ function getLanguageCode(locale: string) {
   return locale.toLowerCase().split("-")[0];
 }
 
+/** Locale codes whose UI must render right-to-left. */
+const RTL_LANGUAGES = new Set(["he", "ar", "fa", "ur"]);
+
+export function getLocaleDir(locale?: string | null): "rtl" | "ltr" {
+  if (!locale) return "ltr";
+  return RTL_LANGUAGES.has(getLanguageCode(locale)) ? "rtl" : "ltr";
+}
+
 export function resolveLocale(
   preferredLocale?: string | null,
   browserLocale?: string | null,

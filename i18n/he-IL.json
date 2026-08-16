@@ -1,0 +1,2125 @@
+{
+	"common": {
+		"appName": "Kaneo",
+		"actions": {
+			"cancel": "ביטול",
+			"close": "סגירה",
+			"clearAll": "ניקוי הכול",
+			"delete": "מחיקה",
+			"deleting": "מוחק...",
+			"markAllRead": "סימון הכול כנקרא",
+			"remove": "הסרה",
+			"reset": "איפוס",
+			"filter": "סינון",
+			"clearAllFilters": "ניקוי כל המסננים"
+		},
+		"a11y": {
+			"toggleSidebar": "החלפת סרגל הצד"
+		},
+		"sidebar": {
+			"title": "סרגל הצד",
+			"mobileDescription": "מציג את סרגל הצד לנייד."
+		},
+		"empty": {
+			"loading": "טוען..."
+		},
+		"pagination": {
+			"label": "דפים",
+			"previous": "הקודם",
+			"next": "הבא",
+			"previousPage": "מעבר לדף הקודם",
+			"nextPage": "מעבר לדף הבא",
+			"morePages": "עוד דפים"
+		},
+		"breadcrumb": {
+			"label": "פירורי לחם",
+			"more": "עוד"
+		},
+		"language": {
+			"english": "אנגלית",
+			"german": "גרמנית",
+			"greek": "יוונית",
+			"macedonian": "מקדונית",
+			"french": "צרפתית",
+			"spanish": "ספרדית",
+			"dutch": "הולנדית",
+			"korean": "קוריאנית",
+			"chinese": "סינית",
+			"italian": "איטלקית"
+		},
+		"people": {
+			"someone": "מישהו",
+			"unknown": "לא ידוע"
+		},
+		"error": {
+			"title": "משהו השתבש",
+			"troubleshooting": "שלבי פתרון בעיות:",
+			"tryAgain": "נסה שוב",
+			"viewDeploymentGuide": "מעבר למדריך הפריסה",
+			"refreshPage": "רענון הדף"
+		},
+		"formats": {
+			"never": "לעולם"
+		},
+		"modals": {
+			"createProject": {
+				"title": "יצירת פרויקט חדש",
+				"breadcrumbNew": "יצירת פרויקט חדש",
+				"workspaceFallback": "סביבת עבודה",
+				"description": "צור פרויקט חדש בסביבת העבודה שלך על ידי מתן שם, מפתח ובחירת אייקון.",
+				"pickIcon": "בחירת אייקון",
+				"searchIcons": "חיפוש אייקונים...",
+				"projectName": "שם הפרויקט",
+				"keyLabel": "מפתח:",
+				"keyHint": "משמש למזהי נושאים (למשל, {{example}}-123)",
+				"createButton": "יצירת פרויקט",
+				"successToast": "הפרויקט נוצר בהצלחה",
+				"errorToast": "יצירת הפרויקט נכשלה"
+			},
+			"createWorkspace": {
+				"breadcrumbKaneo": "KANEO",
+				"title": "יצירת סביבת עבודה חדשה",
+				"description": "צור סביבת עבודה חדשה על ידי ציין שם לסביבת העבודה שלך.",
+				"namePlaceholder": "שם סביבת העבודה",
+				"descriptionPlaceholder": "הוספת תיאור...",
+				"createButton": "יצירת סביבת עבודה",
+				"successToast": "סביבת העבודה נוצרה בהצלחה",
+				"errorToast": "יצירת סביבת העבודה נכשלה"
+			},
+			"createTask": {
+				"breadcrumbTask": "משימה",
+				"selectProject": "בחירת פרויקט",
+				"title": "משימה חדשה",
+				"description": "צור משימה חדשה על ידי ציין כותרת, תיאור ופרטים נוספים.",
+				"taskTitlePlaceholder": "כותרת המשימה",
+				"descriptionPlaceholder": "הוספת תיאור למשימה...",
+				"chooseProjectForImages": "בחר פרויקט לפני העלאת תמונות.",
+				"prepareTaskError": "הכנת המשימה נכשלה",
+				"successCreated": "המשימה נוצרה בהצלחה",
+				"successUpdated": "המשימה עודכנה בהצלחה",
+				"createError": "יצירת המשימה נכשלה",
+				"priority": "דחיפות",
+				"statusFallback": "בטיפול",
+				"startDate": "תאריך התחלה",
+				"dueDate": "תאריך יעד",
+				"clearStartDate": "ניקוי תאריך ההתחלה",
+				"clearDueDate": "ניקוי תאריך היעד",
+				"assign": "שיוך",
+				"assignUnassigned": "לא משויך",
+				"assignUnassignedTitle": "לא משויך",
+				"labels": "תגים",
+				"searchLabels": "חיפוש תגים...",
+				"noLabelsFound": "לא נמצאו תגים",
+				"createLabel": "יצירת תג \"{{name}}\"",
+				"chooseColor": "בחירת צבע",
+				"labelCreated": "התג נוצר",
+				"labelCreateError": "יצירת התג נכשלה",
+				"createMore": "יצירה נוספת",
+				"createButton": "יצירת משימה",
+				"untitledTask": "משימה ללא כותרת",
+				"labelColors": {
+					"stone": "אבן",
+					"slate": "צפחה",
+					"lavender": "לבנדר",
+					"sage": "ירוק מרווה",
+					"forest": "יער",
+					"amber": "ענבר",
+					"terracotta": "טרקוטה",
+					"rose": "ורד",
+					"crimson": "ארגמן"
+				}
+			}
+		}
+	},
+	"auth": {
+		"signIn": {
+			"pageTitle": "התחברות",
+			"title": "ברוך שובך",
+			"subtitle": "הזן את פרטיך לגישה לסביבת העבודה שלך",
+			"invitationSubtitle": "התחבר כדי לקבל את ההזמנה שלך",
+			"invitationAlert": "לאחר התחברות תוכל לקבל את ההזמנה לסביבת העבודה שלך.",
+			"signingIn": "מתחבר...",
+			"continueWithGoogle": "המשך עם Google",
+			"continueWithGithub": "המשך עם GitHub",
+			"continueWithDiscord": "המשך עם Discord",
+			"continueWithOidc": "המשך עם OIDC",
+			"lastUsed": "בשימוש לאחרונה",
+			"registrationDisabled": "ההרשמה הציבורית מושבתת. השתמש בהזמנה כדי ליצור חשבון.",
+			"passwordRegistrationDisabled": "הרשמה עם סיסמה מושבתת. השתמש באפשרות התחברות דרך שירות חברתי או OIDC כדי ליצור חשבון.",
+			"toggleMessage": "אין לך חשבון?",
+			"toggleLink": "יצירת חשבון",
+			"guestSuccess": "נכנסת כאורח",
+			"guestError": "ההתחברות כאורח נכשלה",
+			"oidcError": "ההתחברות עם OIDC נכשלה",
+			"googleError": "ההתחברות עם Google נכשלה",
+			"githubError": "ההתחברות עם GitHub נכשלה",
+			"discordError": "ההתחברות עם Discord נכשלה",
+			"errors": {
+				"account_not_linked": "לא ניתן לקשר זהות זו לחשבון הקיים. התחבר בדואר אלקטרוני כדי לוודא את החשבון, ולאחר מכן נסה SSO שוב. אם התחברות במייל אינה זמינה, פנה למנהל המערכת.",
+				"oauth_code_verification_failed": "אימות OAuth נכשל. נסה שוב.",
+				"registration_is_currently_disabled_you_need_a_valid_invitation_to_create_an_account_": "ההרשמה כרגע מושבתת. נדרשת הזמנה חוקית כדי ליצור חשבון."
+			},
+			"instanceStatusError": "לא ניתן להגיע לשרת. נסה שוב בעוד רגע."
+		},
+		"providers": {
+			"google": "Google",
+			"discord": "Discord"
+		},
+		"forms": {
+			"or": "או",
+			"email": "דואר אלקטרוני",
+			"password": "סיסמה",
+			"emailPlaceholder": "me@example.com",
+			"passwordPlaceholder": "••••••••",
+			"showPassword": "הצגת סיסמה",
+			"hidePassword": "הסתרת סיסמה"
+		},
+		"checkEmail": {
+			"pageTitle": "בדוק את דואר האלקטרוני שלך",
+			"title": "בדוק את הדואר האלקטרוני שלך",
+			"inboxMessage": "שלחנו לך קישור כניסה זמני. אנא בדוק את תיבת הדואר שלך ב-<email>{{email}}</email>.",
+			"emailFallback": "כתובת הדואר האלקטרוני שלך",
+			"backToLogin": "חזרה להתחברות"
+		},
+		"signUp": {
+			"pageTitle": "יצירת חשבון",
+			"title": "יצירת חשבון",
+			"subtitleInvitation": "צור חשבון כדי לקבל את ההזמנה שלך",
+			"subtitleRegistrationDisabled": "ההרשמה דורשת הזמנה",
+			"subtitlePasswordDisabled": "השתמש בהתחברות דרך שירות חברתי או OIDC כדי ליצור חשבון",
+			"subtitleDefault": "התחיל עם סביבת העבודה שלך",
+			"invitationAlert": "לאחר יצירת חשבון, תוכל לקבל את ההזמנה לסביבת העבודה שלך.",
+			"registrationDisabledAlert": "ההרשמה כרגע מושבתת. אם הוזמנת, הזן את כתובת הדואר האלקטרוני שקיבלה את ההזמנה כדי ליצור חשבון.",
+			"passwordDisabledAlert": "יצירת חשבון על בסיס סיסמה מושבתת. השתמש בשיטת התחברות חברתית או OIDC מהדף של ההתחברות.",
+			"signingIn": "מתחבר...",
+			"continueAsGuest": "המשך כאורח",
+			"toggleMessage": "כבר יש לך חשבון?",
+			"toggleLink": "התחברות",
+			"instanceStatusError": "לא ניתן להגיע לשרת. נסה שוב בעוד רגע.",
+			"instanceAdminTitle": "הגדר את סביבת Kaneo שלך",
+			"instanceAdminSubtitle": "החשבון הזה הופך למנהל ההתקנה עם גישה מלאה."
+		},
+		"verifyOtp": {
+			"pageTitle": "אימות קוד",
+			"title": "הזן קוד אימות",
+			"subtitle": "השתמש בקוד בן 6 ספרות שנשלח לדואר האלקטרוני שלך כדי להמשיך",
+			"codeSentTo": "הקוד נשלח אל {{email}}",
+			"verificationCodeLabel": "קוד אימות",
+			"verifying": "מאמת...",
+			"verifyAndSignIn": "אימות וכניסה",
+			"changeEmail": "שינוי דואר אלקטרוני",
+			"resend": "שליחה חוזרת",
+			"validation": {
+				"codeLength": "הקוד חייב להיות 6 ספרות"
+			},
+			"toast": {
+				"invalidCode": "קוד אימות שגוי",
+				"signedInSuccess": "נכנסת בהצלחה!",
+				"verifyFailed": "אימות הקוד נכשל",
+				"resendFailed": "שליחה חוזרת של הקוד נכשלה",
+				"resendSuccess": "קוד אימות חדש נשלח!"
+			}
+		},
+		"otpSignIn": {
+			"sendFailed": "שליחת קוד האימות נכשלה",
+			"codeSent": "קוד האימות נשלח! בדוק את הדואר האלקטרוני שלך.",
+			"sending": "שולח...",
+			"sendVerificationCode": "שליחת קוד אימות"
+		},
+		"signInForm": {
+			"failedSignIn": "ההתחברות נכשלה",
+			"signedInSuccess": "נכנסת בהצלחה",
+			"signingIn": "מתחבר...",
+			"signIn": "התחברות"
+		},
+		"signUpForm": {
+			"fullName": "שם מלא",
+			"namePlaceholder": "יוסי לוי",
+			"failedSignUp": "ההרשמה נכשלה",
+			"accountCreated": "החשבון נוצר בהצלחה",
+			"passwordTooShort": "הסיסמה קצרה מדי",
+			"creatingAccount": "יוצר חשבון...",
+			"createAccount": "יצירת חשבון"
+		},
+		"invitation": {
+			"pageTitleAccept": "קבלת הזמנה",
+			"pageTitleError": "שגיאת הזמנה",
+			"pageTitleInvalid": "הזמנה לא תקינה",
+			"loadingTitle": "טוען הזמנה...",
+			"errorTitle": "שגיאת הזמנה",
+			"invalidTitle": "הזמנה לא תקינה",
+			"invitationExpired": "ההזמנה פגה",
+			"errorLoadDescription": "טעינת פרטי ההזמנה נכשל. ההזמנה עלולה להיות לא תקינה או פגה.",
+			"goToSignIn": "מעבר להתחברות",
+			"workspaceLabel": "סביבת עבודה: {{workspaceName}}",
+			"joinWorkspace": "הצטרף ל{{workspaceName}}",
+			"inviteBodySignedIn": "<inviter>{{inviterName}}</inviter> הזמין אותך להצטרף לסביבת העבודה שלו.",
+			"inviteBodySignedOut": "<inviter>{{inviterName}}</inviter> הזמין אותך להצטרף לסביבת העבודה שלו ב-Kaneo.",
+			"createAccountOrSignIn": "צור חשבון כדי לקבל את ההזמנה, או התחבר אם כבר יש לך חשבון.",
+			"createAccount": "יצירת חשבון",
+			"accepting": "מקבל...",
+			"acceptInvitation": "קבלת ההזמנה",
+			"goToDashboard": "מעבר ללוח הבקרה",
+			"signedInAs": "מחובר כ-<email>{{email}}</email>",
+			"youveBeenInvited": "הוזמנת!",
+			"invitationFor": "הזמנה עבור: <email>{{email}}</email>",
+			"signIn": "התחברות",
+			"toast": {
+				"acceptFailed": "קבלת ההזמנה נכשלה",
+				"acceptSuccess": "ההזמנה התקבלה! ברוך הבא לצוות."
+			}
+		},
+		"onboarding": {
+			"pageTitle": "ברוך הבא ל־Kaneo",
+			"workspacePageTitle": "יצירת סביבת עבודה",
+			"createWorkspaceTitle": "יצירת סביבת עבודה",
+			"createWorkspaceSubtitle": "הגדר את סביבת העבודה שלך כדי להתחיל לנהל פרויקטים",
+			"workspaceName": "שם סביבת העבודה",
+			"workspaceNamePlaceholder": "למשל. Acme Inc, הצוות שלי",
+			"descriptionOptional": "תיאור (אופציונלי)",
+			"descriptionPlaceholder": "על מה הצוות שלך עובד?",
+			"creating": "יוצר...",
+			"createWorkspace": "יצירת סביבת עבודה",
+			"workspaceCreatedTitle": "סביבת העבודה נוצרה",
+			"redirectingToWorkspace": "מועבר ל-<name>{{name}}</name>...",
+			"toast": {
+				"workspaceCreated": "סביבת העבודה נוצרה בהצלחה",
+				"createFailed": "יצירת סביבת העבודה נכשלה"
+			},
+			"validation": {
+				"workspaceNameRequired": "שם סביבת העבודה הוא חובה"
+			}
+		},
+		"profileSetup": {
+			"pageTitle": "השלמת פרופיל",
+			"completeTitle": "השלם את הפרופיל שלך",
+			"subtitle": "אנא הזן את שמך כדי להתחיל",
+			"yourName": "השם שלך",
+			"namePlaceholder": "למשל. יוסי לוי",
+			"saving": "שומר...",
+			"continue": "המשך",
+			"welcome": "ברוך הבא, {{name}}!",
+			"redirecting": "מועבר ללוח הבקרה שלך...",
+			"toast": {
+				"updateSuccess": "הפרופיל עודכן בהצלחה",
+				"updateFailed": "עדכון הפרופיל נכשל"
+			},
+			"validation": {
+				"nameRequired": "השם הוא חובה",
+				"nameShort": "השם חייב להכיל לפחות 2 תווים"
+			}
+		}
+	},
+	"settings": {
+		"account": "חשבון",
+		"developer": "מפתח",
+		"information": "מידע",
+		"notifications": "התראות",
+		"preferences": "העדפות",
+		"apiKeys": "מפתחות API",
+		"informationPage": {
+			"pageTitle": "מידע אישי",
+			"title": "מידע אישי",
+			"subtitle": "נהל את הפרטים האישיים ואת פרטי החשבון שלך.",
+			"sectionTitle": "פרטי חשבון",
+			"sectionSubtitle": "נהל את הפרופיל ופרטי החשבון שלך.",
+			"profilePicture": "תמונת פרופיל",
+			"fullName": "שם מלא",
+			"fullNamePlaceholder": "הזן את שמך",
+			"email": "דואר אלקטרוני",
+			"emailPlaceholder": "הזן את הדואר האלקטרוני שלך",
+			"updateSuccess": "הפרופיל עודכן בהצלחה",
+			"updateError": "עדכון הפרופיל נכשל",
+			"validation": {
+				"nameRequired": "השם הוא חובה",
+				"nameShort": "השם חייב להכיל לפחות 2 תווים",
+				"invalidEmail": "כתובת דואר אלקטרוני לא תקינה"
+			},
+			"avatar": {
+				"hint": "הקלק על התמונה שלך כדי לשנות או להסיר אותה. נחתך לריבוע ומוקט לצורה 256x256.",
+				"remove": "הסרת תמונת פרופיל",
+				"updateSuccess": "תמונת הפרופיל עודכנה",
+				"updateError": "עדכון תמונת הפרופיל נכשל",
+				"removeSuccess": "תמונת הפרופיל הוסרה",
+				"removeError": "הסרת תמונת הפרופיל נכשלה",
+				"edit": "שנה את תמונת הפרופיל שלך",
+				"change": "שינוי תמונת פרופיל"
+			},
+			"deleteAccount": {
+				"sectionTitle": "אזור סיכון",
+				"sectionSubtitle": "פעולות בלתי-הפיכות שמשפיעות על כל החשבון שלך.",
+				"title": "מחיקת חשבון",
+				"description": "סביבות עבודה שרק אתה חבר בהן נמחקות יחד עם החשבון. במקומות אחרים, המשימות שלך נשארות ומפסיקות להיות משויכות, והתגובות שלך מוסרות.",
+				"modalTitle": "למחוק את החשבון?",
+				"modalDescription": "פעולה זו מוחקת לצמיתות את החשבון שלך ואינה ניתנת לביטול.",
+				"confirmLabel": "הקלד {{email}} כדי לאשר",
+				"confirm": "מחיקת חשבון",
+				"success": "החשבון שלך נמחק",
+				"error": "מחיקת החשבון נכשלה",
+				"sessionTooOld": "לשם אבטחה, התנתק והיכנס שוב לפני מחיקת החשבון."
+			}
+		},
+		"notificationsPage": {
+			"pageTitle": "התראות",
+			"title": "התראות",
+			"subtitle": "בחר כיצד Kaneo מספק את ההתראות לחשבונך ואילו ערוצים להשתמש.",
+			"statusConnected": "מחובר",
+			"statusPaused": "מושהה",
+			"emailTitle": "דואר אלקטרוני",
+			"emailDescription": "השתמש בדואר האלקטרוני של החשבון שלך כיעד ההתראות.",
+			"accountEmailLabel": "דואר אלקטרוני של חשבון",
+			"accountEmailNoAddress": "אין כתובת דואר אלקטרוני לחשבון",
+			"accountEmailHint": "השליחה בדואר אלקטרוני תמיד נשלחת לדואר האלקטרוני של החשבון המחובר.",
+			"saveChanges": "שמירת שינויים",
+			"disconnect": "נתק",
+			"ntfyTitle": "ntfy",
+			"ntfyDescription": "פרסם התראות־החשבון לערוץ ntfy.",
+			"serverUrl": "כתובת השרת",
+			"topic": "ערוץ",
+			"token": "אסימון",
+			"ntfyServerPlaceholder": "https://ntfy.example.com",
+			"ntfyTopicPlaceholder": "team-alerts",
+			"ntfyTokenPlaceholder": "אסימון bearer אופציונלי",
+			"ntfyTokenHintConfigured": "אסימון כבר מוגדר ({{masked}}). הזן אסימון חדש כדי להחליפו.",
+			"ntfyTokenHintOptional": "אופציונלי. ספק אסימון אם שרת ה-ntfy שלך דורש אימות.",
+			"connectNtfy": "חיבור ntfy",
+			"gotifyTitle": "Gotify",
+			"gotifyDescription": "שלח התראות של החשבון לשרת Gotify שלך.",
+			"gotifyTokenLabel": "אסימון אפליקציה",
+			"gotifyServerPlaceholder": "https://gotify.example.com",
+			"gotifyTokenPlaceholder": "אסימון אפליקציית Gotify",
+			"gotifyTokenHintConfigured": "אסימון אפליקציה כבר מוגדר ({{masked}}). הזן אסימון חדש כדי להחליפו.",
+			"gotifyTokenHintRequired": "חובה. השתמש באסימון אפליקציה משרת Gotify שלך.",
+			"connectGotify": "חיבור Gotify",
+			"webhookTitle": "webhook מותאם אישית",
+			"webhookDescription": "שלח התראות של החשבון ליעד שלך כסייר JSON.",
+			"endpointUrl": "כתובת היעד",
+			"signingSecret": "סוד חתימה",
+			"webhookUrlPlaceholder": "https://example.com/webhooks/kaneo",
+			"webhookSecretPlaceholder": "סוד משותף אופציונלי",
+			"webhookSecretHintConfigured": "סוד חתימה כבר מוגדר ({{masked}}). הזן חדש להחליפו.",
+			"webhookSecretHintOptional": "אופציונלי. Kaneo חותם את גוף הבקשה כאשר מוגדר סוד.",
+			"connectWebhook": "חיבור webhook",
+			"workspaceRulesTitle": "כללי שליחה בסביבת עבודה",
+			"workspaceRulesDescription": "השתמש שוב בערוצים הגלובליים שלך, ולאחר מכן בחר אילו סביבות עבודה ופרויקטים רשאים לשלוח התראות של החשבון.",
+			"workspaceCardHint": "בחר אילו ערוצים סביבת עבודה זו יכולה להשתמש להתראות החשבון.",
+			"workspaceEnabledLabel": "הפעל התראות עבור {{workspaceName}}",
+			"eventPreferencesTitle": "ספר לי על",
+			"eventPreferencesDescription": "בחר אילו אירועי משימה יוצרים התראות באפליקציה וניתן לשלוחה לערוצים המחוברים שלך.",
+			"eventTaskAssignments": "הקצאות משימות",
+			"eventComments": "הערות ואזכורים",
+			"eventCommentsHint": "כולל הערות חדשות על משימות שהוקצו לך ואזכורים ישירים @.",
+			"eventStatusChanges": "שינויי סטטוס של משימות",
+			"eventDueDateReminders": "תזכורות תאריך יעד",
+			"reminderLeadTimeLabel": "תזכורת לפני תאריך היעד",
+			"reminderLeadTimeHint": "בין שעה ל-30 ימים לפני. התראות על עיכוב נשלחות בנפרד.",
+			"reminderLeadTimeUnitHours": "שעות",
+			"reminderLeadTimeUnitDays": "ימים",
+			"reminderLeadTimeInvalid": "הזן מספר שלם בין 1 ל-{{max}}.",
+			"saveEventPreferences": "שמירת סוגי התראות",
+			"workspaceCardLabelEmail": "דואר אלקטרוני",
+			"workspaceCardLabelNtfy": "ntfy",
+			"workspaceCardLabelGotify": "Gotify",
+			"workspaceCardLabelWebhook": "webhook מותאם אישית",
+			"emailChannelHintEnabled": "שלח התראות סביבת עבודה תואמות בדואר אלקטרוני.",
+			"emailChannelHintDisabled": "הגדר ואפשר דואר אלקטרוני ברמה הגלובלית תחילה.",
+			"ntfyChannelHintEnabled": "שלח התראות סביבת עבודה תואמות ל-ntfy.",
+			"ntfyChannelHintDisabled": "הגדר ואפשר ntfy ברמה הגלובלית תחילה.",
+			"gotifyChannelHintEnabled": "שלח התראות סביבת עבודה תואמות ל-Gotify.",
+			"gotifyChannelHintDisabled": "הגדר ואפשר Gotify ברמה הגלובלית תחילה.",
+			"webhookChannelHintEnabled": "שלח התראות סביבת עבודה תואמות ל-webhook שלך.",
+			"webhookChannelHintDisabled": "הגדר ואפשר את ה-webhook ברמה הגלובלית תחילה.",
+			"projectScope": "היקף הפרויקט",
+			"projectScopeDescription": "כל הפרויקטים כלולים כברירת מחדל. ניתן לצמצם זאת אם סביבת עבודה זו צריכה לשלוח התראות רק מפרויקטים נבחרים.",
+			"allProjects": "כל הפרויקטים",
+			"allProjectsDescription": "שליחת התראות מכל פרויקט בסביבת workspace זו.",
+			"selectedProjects": "פרויקטים נבחרים",
+			"selectedProjectsDescription": "שלח התראות רק מפרויקטים נבחרים.",
+			"noProjectsInWorkspace": "אין עדיין פרויקטים זמינים לסביבת עבודה זו.",
+			"createRule": "יצירת כלל",
+			"removeRule": "הסרת כלל",
+			"toastEmailSaved": "הגדרות ההתראות בדואר אלקטרוני נשמרו",
+			"toastEmailSaveFailed": "שמירת הגדרות הדוא״ל נכשלה",
+			"toastNtfySaved": "הגדרות ntfy נשמרו",
+			"toastNtfySaveFailed": "שמירת הגדרות ntfy נכשלה",
+			"toastNtfyDisconnected": "ntfy הופסק",
+			"toastNtfyDisconnectFailed": "הפסקת ntfy נכשלה",
+			"toastGotifySaved": "הגדרות Gotify נשמרו",
+			"toastGotifySaveFailed": "שמירת הגדרות Gotify נכשלה",
+			"toastGotifyDisconnected": "Gotify הופסק",
+			"toastGotifyDisconnectFailed": "הפסקת Gotify נכשלה",
+			"toastPreferencesSaveFailed": "שמירת העדפות ההתראות נכשלה",
+			"toastPreferencesSaved": "העדפות ההתראות נשמרו",
+			"toastRuleRemoveFailed": "הסרת כלל ההתראות של סביבת העבודה נכשלה",
+			"toastRuleRemoved": "הוסר כלל ההתראות עבור {{workspaceName}}",
+			"toastRuleRemovedGeneric": "כלל ההתראות של סביבת העבודה הוסר",
+			"toastRuleSaveFailed": "שמירת כלל ההתראות של סביבת העבודה נכשלה",
+			"toastRuleSaved": "נשמר כלל ההתראות עבור {{workspaceName}}",
+			"toastRuleSavedGeneric": "כלל ההתראות של סביבת העבודה נשמר",
+			"toastWebhookDisconnectFailed": "ניתוק ה-webhook נכשל",
+			"toastWebhookDisconnected": "ה־webhook נותק",
+			"toastWebhookSaveFailed": "שמירת הגדרות ה־webhook נכשלה",
+			"toastWebhookSaved": "הגדרות ה־webhook נשמרו"
+		},
+		"preferencesPage": {
+			"title": "העדפות",
+			"subtitle": "התאם אישית את חוויית Kaneo שלך.",
+			"appearanceTitle": "מראה",
+			"appearanceSubtitle": "הגדרות ויזואליות והעדפות פריסה.",
+			"theme": "ערכת נושא",
+			"themeDescription": "בחר את סכמת הצבעים המועדפת",
+			"selectTheme": "בחירת ערכת נושא",
+			"themeLight": "בהיר",
+			"themeDark": "כהה",
+			"themeSystem": "מערכת",
+			"language": "שפה",
+			"languageDescription": "בחר את שפת הממשק המועדפת",
+			"selectLanguage": "בחירת שפה",
+			"firstDayOfWeek": "יום ראשון בשבוע",
+			"firstDayOfWeekDescription": "בחר באיזה יום מתחילים לוחות שנה וטווחים שבועיים",
+			"selectFirstDayOfWeek": "בחירת היום הראשון",
+			"weekStartsOnSunday": "יום ראשון",
+			"weekStartsOnMonday": "יום שני",
+			"weekStartsOnSaturday": "שבת",
+			"defaultView": "תצוגת ברירת מחדל",
+			"defaultViewDescription": "בחר את מצב תצוגת המשימות המועדף",
+			"selectViewMode": "בחירת מצב תצוגה",
+			"board": "לוח",
+			"list": "רשימה",
+			"gantt": "גנט",
+			"sidebarDefault": "ברירת מחדל של סרגל צד",
+			"sidebarDefaultDescription": "השאר סרגל הצד פתוח בעת ההפעלה",
+			"displayOptions": "אפשרויות תצוגה",
+			"displayOptionsDescription": "בחר איזה מידע להציג בתצוגות משימות",
+			"taskNumbers": "מספרי משימות",
+			"taskNumbersDescription": "הצג מזהים ומספרים של משימות",
+			"assignees": "אחראים",
+			"assigneesDescription": "הצג למי הוקצו משימות",
+			"dueDates": "תאריכי יעד",
+			"dueDatesDescription": "הצג מועדים של משימות",
+			"labels": "תגים",
+			"labelsDescription": "הצג תגים ותוויות של משימות",
+			"priority": "דחיפות",
+			"priorityDescription": "הצג מחווני דחיפות"
+		},
+		"developerPage": {
+			"pageTitle": "הגדרות מפתח",
+			"title": "הגדרות מפתח",
+			"subtitle": "נהל את מפתחות ה-API ומשאבי הפיתוח שלך.",
+			"apiKeysCardTitle": "מפתחות API",
+			"apiKeysCardDescription": "צור ונהל מפתחות API לגישה תכנותית ל-Kaneo.",
+			"createApiKey": "יצירת מפתח API",
+			"unnamedKey": "מפתח ללא שם"
+		},
+		"apiKey": {
+			"createdModal": {
+				"title": "מפתח API נוצר",
+				"description": "מפתח ה-API שלך \"{{keyName}}\" נוצר בהצלחה.",
+				"yourApiKey": "מפתח ה-API שלך",
+				"copy": "העתקה",
+				"copied": "הועתק",
+				"toastCopied": "מפתח ה-API הועתק ללוח",
+				"alertTitle": "הצלחה! מפתח ה-API שלך נוצר",
+				"alertDescription": "העתק את המפתח הזה עכשיו. לא תוכל לראות אותו שוב.",
+				"done": "סיום",
+				"copyToContinue": "העתק את המפתח כדי להמשיך"
+			},
+			"table": {
+				"loading": "טוען מפתחות API...",
+				"empty": "עדיין אין מפתחות API. צור אחד כדי להתחיל.",
+				"columnName": "שם",
+				"columnKey": "מפתח",
+				"columnCreated": "נוצר",
+				"columnExpires": "תפוגה",
+				"columnActions": "פעולות",
+				"unnamedKey": "מפתח ללא שם",
+				"expiredBadge": "פג תוקף {{label}}",
+				"deleteConfirmTitle": "למחוק מפתח API?",
+				"deleteConfirmDescription": "לא ניתן לבטל פעולה זו. זה ימחק לצמיתות את {{name}}.",
+				"deleteFallbackName": "מפתח ה-API הזה",
+				"delete": "מחיקה",
+				"deleting": "מוחק...",
+				"deleteAria": "מחיקת {{name}}",
+				"deleteAriaFallback": "מפתח API",
+				"toastDeleted": "מפתח ה-API נמחק בהצלחה",
+				"toastDeleteError": "מחיקת מפתח ה-API נכשלה"
+			},
+			"createDialog": {
+				"title": "יצירת מפתח API",
+				"description": "צור מפתח API חדש כדי לגשת ל־Kaneo API באופן תכנותי.",
+				"nameLabel": "שם",
+				"namePlaceholder": "מפתח ה-API שלי",
+				"nameDescription": "שם תיאורי למפתח ה-API הזה",
+				"expirationLabel": "תפוגה",
+				"expirationPlaceholder": "בחירת תפוגה",
+				"expirationDescription": "בחר כמה זמן מפתח API זה יישאר תקף. לעולם יוצר מפתח ללא תפוגה אוטומטית.",
+				"expiration1d": "יום אחד",
+				"expiration7d": "7 ימים",
+				"expiration30d": "30 ימים",
+				"expiration90d": "90 ימים",
+				"expirationNever": "לעולם",
+				"create": "יצירה",
+				"creating": "יוצר...",
+				"failedCreate": "יצירת מפתח ה-API נכשלה",
+				"validation": {
+					"nameRequired": "השם הוא חובה",
+					"nameShort": "השם חייב להכיל לפחות 3 תווים",
+					"expirationRequired": "התפוגה היא חובה"
+				}
+			}
+		},
+		"workspaceGeneral": {
+			"pageTitle": "הגדרות כלליות",
+			"title": "הגדרות כלליות",
+			"subtitle": "נהל את השם והתיאור של סביבת העבודה שלך.",
+			"workspaceInfoTitle": "מידע סביבת העבודה",
+			"workspaceInfoSubtitle": "הגדר את פרטי והעדפות סביבת העבודה שלך.",
+			"nameLabel": "שם סביבת העבודה",
+			"nameHint": "השם של סביבת העבודה שלך",
+			"namePlaceholder": "הזן את שם סביבת העבודה",
+			"descriptionLabel": "תיאור",
+			"descriptionHint": "תיאור קצר של סביבת העבודה שלך",
+			"descriptionPlaceholder": "הזן תיאור של סביבת העבודה",
+			"dangerZone": "אזור סיכון",
+			"dangerZoneSubtitle": "פעולות בלתי-הפיכות והרסניות.",
+			"deleteWorkspace": "מחיקת סביבת עבודה",
+			"deleteWorkspaceDescription": "תזמן מחיקת סביבת העבודה לצמיתות",
+			"deleteModalTitle": "למחוק את סביבת העבודה?",
+			"deleteModalDescription": "פעולה זו תמחק לצמיתות את סביבת העבודה \"{{name}}\" וכל הנתונים שלה. לא ניתן לבטל פעולה זו.",
+			"deleteModalConfirm": "מחיקת סביבת עבודה",
+			"toastUpdated": "סביבת העבודה עודכנה בהצלחה",
+			"toastUpdateError": "עדכון סביבת העבודה נכשל",
+			"toastDeleted": "סביבת העבודה נמחקה בהצלחה",
+			"toastDeleteError": "מחיקת סביבת העבודה נכשלה",
+			"validation": {
+				"nameRequired": "שם סביבת העבודה הוא חובה",
+				"nameShort": "שם סביבת העבודה חייב להכיל לפחות 2 תווים"
+			},
+			"transferOwnership": {
+				"toastSuccess": "הבעלות הועברה",
+				"toastError": "העברת הבעלות נכשלה",
+				"title": "העברת בעלות",
+				"subtitle": "העבר את סביבת העבודה לחבר אחר. תהיה מנהל ותאבד היכולות הייחודיות לבעלים.",
+				"pickerLabel": "בעלים חדש",
+				"noEligibleMembers": "הזמן לפחות חבר אחד נוסף לפני שתוכל להעביר את הבעלות.",
+				"pickerHint": "הם יהפכו לבעלים הבלעדיים של סביבת העבודה הזו.",
+				"pickerPlaceholder": "בחירת חבר",
+				"button": "העברה",
+				"dialogTitle": "להעביר את הבעלות?",
+				"dialogDescription": "{{name}} יהפוך לבעלים הבלעדי של {{workspace}}. תישאר עם גישת מנהל אבל תאבד יכולות ייחודיות לבעלים כמו מחיקת סביבת העבודה או העברתה שוב.",
+				"transferring": "מעביר...",
+				"confirm": "העברת בעלות"
+			}
+		},
+		"workspaceRoles": {
+			"pageTitle": "תפקידים",
+			"title": "תפקידים",
+			"subtitle": "הגדר אילו פעולות חברים יכולים לבצע ב-{{workspaceName}}.",
+			"thisWorkspace": "סביבת העבודה הזאת",
+			"noAccess": "נדרשת גישת מנהל או בעלים כדי לנהל תפקידים בסביבת עבודה.",
+			"sectionTitle": "תפקידי סביבת עבודה",
+			"sectionSubtitle": "ערוך את התפקידים ברירת מחדל או הוסף תפקיד מותאם. חברים שומרים על שם התפקיד המוקצה להם לאורך עריכות.",
+			"newRole": "תפקיד חדש",
+			"loading": "טוען...",
+			"loadError": "טעינת התפקידים נכשלה.",
+			"emptyTitle": "אין עדיין תפקידים",
+			"emptyDescription": "תפקידים מותר יופיע כאן לאחר שהם יונחלו עבור סביבת העבודה הזו.",
+			"defaultBadge": "ברירת מחדל",
+			"permissionCount_one": "{{count}} הרשאה",
+			"permissionCount_other": "{{count}} הרשאות",
+			"nameLabel": "שם",
+			"nameHint": "אותיות קטנות. לא ניתן לשנות בהמשך.",
+			"namePlaceholder": "למשל. reviewer",
+			"discard": "השלך",
+			"createRole": "יצירת תפקיד",
+			"deleteRole": "מחיקת תפקיד",
+			"defaultRoleHelp": "תפקיד ברירת מחדל: השם שמור ולא ניתן למחוק את השורה.",
+			"unsavedChanges": "יש לך שינויים לא שמורים",
+			"allChangesSaved": "כל השינויים נשמרו",
+			"saveChanges": "שמירת שינויים",
+			"defaultRoleDescriptions": {
+				"viewer": "יכול לצפות ולהגיב על משימות.",
+				"member": "יכול ליצור ולנהל משימות ופרויקטים.",
+				"admin": "בעלי גישה מלאה לסביבת העבודה."
+			},
+			"resources": {
+				"project": "פרויקטים",
+				"task": "משימות",
+				"label": "תגים",
+				"workspace": "סביבת עבודה"
+			},
+			"permissions": {
+				"project": {
+					"create": {
+						"label": "יצירה",
+						"description": "יכול ליצור פרויקטים חדשים"
+					},
+					"read": {
+						"label": "קריאה",
+						"description": "יכול לצפות בפרויקטים"
+					},
+					"update": {
+						"label": "עדכון",
+						"description": "יכול לערוך את הגדרות הפרויקט"
+					},
+					"delete": {
+						"label": "מחיקה",
+						"description": "יכול למחוק פרויקטים"
+					},
+					"share": {
+						"label": "שיתוף",
+						"description": "יכול לשתף פרויקטים"
+					}
+				},
+				"task": {
+					"create": {
+						"label": "יצירה",
+						"description": "יכול ליצור משימות"
+					},
+					"read": {
+						"label": "קריאה",
+						"description": "יכול לצפות במשימות"
+					},
+					"update": {
+						"label": "עדכון",
+						"description": "יכול לערוך משימות"
+					},
+					"delete": {
+						"label": "מחיקה",
+						"description": "יכול למחוק משימות"
+					},
+					"assign": {
+						"label": "הקצאה",
+						"description": "יכול להקצות משימות לחברים"
+					}
+				},
+				"label": {
+					"create": {
+						"label": "יצירה",
+						"description": "יכול ליצור תגים"
+					},
+					"read": {
+						"label": "קריאה",
+						"description": "יכול לצפות בתגים"
+					},
+					"update": {
+						"label": "עדכון",
+						"description": "יכול לערוך תגים"
+					},
+					"delete": {
+						"label": "מחיקה",
+						"description": "יכול למחוק תגים"
+					}
+				},
+				"workspace": {
+					"read": {
+						"label": "קריאה",
+						"description": "יכול לצפות בהגדרות סביבת העבודה"
+					},
+					"update": {
+						"label": "עדכון",
+						"description": "יכול לעדכן הגדרות סביבת העבודה"
+					},
+					"delete": {
+						"label": "מחיקה",
+						"description": "יכול למחוק סביבת עבודה"
+					},
+					"manage_settings": {
+						"label": "ניהול הגדרות",
+						"description": "יכול לנהל הגדרות סביבת עבודה"
+					}
+				}
+			},
+			"validation": {
+				"nameRequired": "שם התפקיד הוא חובה",
+				"nameExists": "קיים כבר תפקיד עם שם זה",
+				"permissionRequired": "יש לבחור לפחות הרשאה אחת"
+			},
+			"toast": {
+				"created": "התפקיד נוצר",
+				"createError": "יצירת התפקיד נכשלה",
+				"updated": "התפקיד עודכן",
+				"updateError": "עדכון התפקיד נכשל",
+				"deleted": "התפקיד נמחק",
+				"deleteError": "מחיקת התפקיד נכשלה"
+			},
+			"deleteDialog": {
+				"title": "מחיקת תפקיד",
+				"description": "פעולה זו תמחק לצמיתות את התפקיד \"{{role}}\". חברים שמשויכים לתפקיד זה יאבדו את ההרשאות."
+			}
+		},
+		"workspaceLabels": {
+			"pageTitle": "הגדרות תגים",
+			"title": "תגים",
+			"subtitle": "צור, ערוך ומחק תגים ברמת סביבת עבודה.",
+			"cardDescription": "נהל תגים שניתן להקצות למשימות.",
+			"createLabel": "יצירת תג",
+			"editLabel": "עריכת תג",
+			"deleteLabel": "מחיקה",
+			"saveLabel": "שמירה",
+			"nameLabel": "שם התג",
+			"namePlaceholder": "הזן את שם התג",
+			"colorLabel": "צבע",
+			"createDescription": "צור תג חדש שניתן להשתמש בו על פני משימות בסביבת עבודה זו.",
+			"editDescription": "עדכן את השם או הצבע של התג הזה.",
+			"deleteConfirmTitle": "למחוק את התג הזה?",
+			"deleteConfirmDescription": "פעולה זו תסיר לצמיתות את התג מכל המשימות. לא ניתן לבטל פעולה זו.",
+			"empty": "אין עדיין תגים. צור את התג הראשון שלך כדי להתחיל.",
+			"createSuccess": "התג נוצר",
+			"updateSuccess": "התג עודכן",
+			"deleteSuccess": "התג נמחק",
+			"createError": "יצירת התג נכשלה",
+			"updateError": "עדכון התג נכשל",
+			"deleteError": "מחיקת התג נכשלה",
+			"nameRequired": "שם התג הוא חובה"
+		},
+		"projectGeneral": {
+			"pageTitle": "הגדרות פרויקט",
+			"title": "הגדרות כלליות",
+			"subtitle": "נהל את שם הפרויקט, מפתח, אייקון ותיאור.",
+			"projectInfoTitle": "מידע הפרויקט",
+			"projectInfoSubtitle": "הגדר את פרטי והעדפות הפרויקט שלך.",
+			"iconLabel": "אייקון",
+			"iconHint": "מוצג בסרגל הצד ובמסכי הפרויקט.",
+			"pickIconTitle": "בחירת אייקון",
+			"searchIconsPlaceholder": "חיפוש אייקונים...",
+			"projectNameLabel": "שם הפרויקט",
+			"projectNameHint": "השם של הפרויקט שלך",
+			"projectNamePlaceholder": "הזן את שם הפרויקט",
+			"keyLabel": "מפתח",
+			"keyHint": "משמש למזהי נושאים (למשל, {{slug}}-123)",
+			"keyPlaceholder": "PRO",
+			"descriptionLabel": "תיאור",
+			"descriptionHint": "תיאור קצר של הפרויקט שלך",
+			"descriptionPlaceholder": "הזן תיאור של הפרויקט",
+			"dangerZone": "אזור סיכון",
+			"dangerZoneSubtitle": "פעולות בלתי-הפיכות והרסניות.",
+			"deleteProject": "מחיקת פרויקט",
+			"deleteProjectDescription": "תזמן מחיקת הפרויקט לצמיתות",
+			"deleteModalTitle": "למחוק את הפרויקט?",
+			"deleteModalDescription": "פעולה זו תמחק לצמיתות את הפרויקט \"{{name}}\" וכל הנתונים שלו. לא ניתן לבטל פעולה זו.",
+			"deleteModalConfirm": "מחיקת פרויקט",
+			"toastUpdated": "הפרויקט עודכן בהצלחה",
+			"toastUpdateError": "עדכון הפרויקט נכשל",
+			"toastDeleted": "הפרויקט נמחק בהצלחה",
+			"toastDeleteError": "מחיקת הפרויקט נכשלה",
+			"validation": {
+				"nameRequired": "שם הפרויקט הוא חובה",
+				"keyRequired": "המפתח הוא חובה",
+				"keyMax": "המפתח חייב להכיל לכל היותר 8 תווים",
+				"iconRequired": "האייקון הוא חובה"
+			},
+			"importExportTasks": "ייבוא/ייצוא",
+			"importExportTasksDescription": "ייבוא וייצוא של משימות."
+		},
+		"projectIntegrations": {
+			"pageTitle": "אינטגרציות פרויקט",
+			"title": "אינטגרציות פרויקט",
+			"subtitle": "חבר את הפרויקט שלך לכלים ושירותים חיצוניים כדי לייעל את זרימת העבודה.",
+			"githubSectionTitle": "אינטגרצית GitHub",
+			"githubSectionSubtitle": "סנכרן משימות עם נושאי GitHub ואפשר סנכרון דו-כיווני.",
+			"giteaSectionTitle": "אינטגרצית Gitea",
+			"giteaSectionSubtitle": "סנכרן משימות עם התקנת Gitea עצמית (self-hosted): נושאים, בקשות משיכה ו־webhooks.",
+			"discordSectionTitle": "אינטגרצית Discord",
+			"discordSectionSubtitle": "שלח עדכוני משימות של הפרויקט לערוץ Discord עם webhook.",
+			"genericWebhookSectionTitle": "Webhooks כלליים",
+			"genericWebhookSectionSubtitle": "שלח אירועי משימות של הפרויקט לכל יעד HTTP כסנן JSON.",
+			"slackSectionTitle": "אינטגרצית Slack",
+			"slackSectionSubtitle": "שלח עדכוני משימות של הפרויקט לערוץ Slack עם webhook נכנס.",
+			"telegramSectionTitle": "אינטגרצית Telegram",
+			"telegramSectionSubtitle": "שלח עדכוני משימות של הפרויקט לצ'אט או נושא Telegram עם בוט."
+		},
+		"projectVisibility": {
+			"pageTitle": "נראות פרויקט",
+			"title": "נראות",
+			"subtitle": "בקר מי יכול לצפות ולגשת לפרויקט שלך.",
+			"sectionTitle": "נראות",
+			"sectionSubtitle": "החלף גישה ציבורית ושתף את ה-URL הציבורי.",
+			"publicAccess": "גישה ציבורית",
+			"publicAccessHint": "אפשר לכל מי שיש לו את ה-URL לצפות בפרויקט זה",
+			"publicUrl": "URL ציבורי",
+			"publicUrlHint": "שתף קישור זה אם הפרויקט ציבורי",
+			"copy": "העתקה",
+			"copiedToast": "הועתק",
+			"toastUpdated": "הנראות עודכנה",
+			"toastUpdateError": "עדכון הנראות נכשל"
+		},
+		"projectWorkflow": {
+			"pageTitle": "הגדרות זרימת עבודה",
+			"title": "זרימת עבודה",
+			"subtitle": "הגדר עמודות לוח וכללי אוטומציה עבור פרויקט זה.",
+			"columnsTitle": "עמודות",
+			"columnsDescription": "נהל את העמודות שמופיעות בלוח שלך. גרור כדי לסדר מחדש. הפעל \"עמודת סיום\" עבור שלבים שמייצגים עבודה שהושלמה.",
+			"automationTitle": "כללי אוטומציה",
+			"automationDescription": "מפה אירועי אינטגרציה לעמודות. כאשר מתרחש אירוע, המשימה המקושרת עוברת לעמודה שצוינה."
+		},
+		"projectSwitcher": {
+			"selectProject": "בחירת פרויקט",
+			"noProjects": "אין פרויקטים"
+		},
+		"columnEditor": {
+			"toastCreated": "העמודה נוצרה",
+			"toastCreateError": "יצירת העמודה נכשלה",
+			"toastRenamed": "העמודה שונתה",
+			"toastRenameError": "עדכון העמודה נכשל",
+			"toastFinalOn": "העמודה סומנה כסופית",
+			"toastFinalOff": "העמודה סומנה כלא סופית",
+			"toastUpdateError": "עדכון העמודה נכשל",
+			"toastIconUpdated": "אייקון העמודה עודכן",
+			"toastDeleted": "העמודה נמחקה",
+			"toastDeleteError": "מחיקת העמודה נכשלה",
+			"loading": "טוען עמודות...",
+			"pickIconTitle": "בחירת אייקון לעמודה",
+			"searchIconsPlaceholder": "חיפוש אייקונים...",
+			"doneColumnTooltip": "התייחס לזאת כעמודת סיום",
+			"doneColumn": "עמודת סיום",
+			"markDoneAria": "סמן את {{name}} כעמודת סיום",
+			"on": "פועל",
+			"off": "כבוי",
+			"newColumnPlaceholder": "שם עמודה חדשה...",
+			"add": "הוספה"
+		},
+		"externalLinks": {
+			"resources": "משאבים",
+			"issue": "נושא",
+			"branch": "ענף",
+			"merged": "מוזג",
+			"draft": "טרוטא",
+			"open": "פתוח"
+		},
+		"tasksImportExport": {
+			"exportTasks": "ייצוא משימות",
+			"importTasks": "ייבוא משימות",
+			"dialogTitle": "ייבוא משימות",
+			"dialogDescription": "העלה קובץ JSON המכיל משימות לייבוא לפרויקט זה.",
+			"expectedFormat": "פורמט מצופה:",
+			"dropHint": "גרור ושחרר כאן את קובץ ה-JSON שלך",
+			"selectFile": "בחירת קובץ",
+			"exporting": "מייצא משימות...",
+			"exportSuccess": "המשימות יוצאו בהצלחה",
+			"exportError": "ייצוא המשימות נכשל",
+			"importing": "מייבא משימות...",
+			"importSuccess": "{{count}} משימות יובאו בהצלחה",
+			"importPartialError": "ייבוא של {{count}} משימות נכשל",
+			"importError": "ייבוא המשימות נכשל",
+			"invalidFormat": "פורמט קובץ ייבוא לא תקין",
+			"noFileDropped": "לא הושלך קובץ",
+			"notJsonFile": "אנא העלה קובץ JSON"
+		},
+		"workflowEditor": {
+			"loading": "טוען...",
+			"createColumnsFirst": "צור עמודות תחילה כדי להגדיר כללי אוטומציה.",
+			"githubHeading": "GitHub",
+			"githubHint": "כאשר מתרחש אירוע GitHub, הזז את המשימה המקושרת לעמודה.",
+			"giteaHeading": "Gitea",
+			"giteaHint": "כאשר מתרחש אירוע webhook של Gitea, הזז את המשימה המקושרת לעמודה.",
+			"selectColumnPlaceholder": "בחירת עמודה...",
+			"toastUpdated": "כלל זרימת העבודה עודכן",
+			"toastError": "עדכון הכלל נכשל",
+			"events": {
+				"branch_push": "דחיפת ענף",
+				"pr_opened": "PR נפתח",
+				"pr_merged": "PR מוזג",
+				"issue_opened": "נושא נפתח",
+				"issue_closed": "נושא נסגר"
+			}
+		},
+		"githubIntegration": {
+			"validation": {
+				"ownerRequired": "בעל מאגר נדרש",
+				"ownerInvalid": "פורמט בעל מאגר לא תקין",
+				"nameRequired": "שם המאגר נדרש",
+				"nameInvalid": "פורמט שם מאגר לא תקין"
+			},
+			"toast": {
+				"installedOk": "GitHub App מותקן כראוי!",
+				"installedMissingPerms": "GitHub App מותקן אך חסרות הרשאות נדרשות",
+				"needsInstallOnRepo": "יש להתקין את GitHub App במאגר זה",
+				"repoNotFound": "המאגר לא נמצא או לא נגיש",
+				"verifyError": "אימות ההתקנה של GitHub נכשל",
+				"installAppFirst": "אנא התקן את GitHub App במאגר זה תחילה",
+				"missingPermsDetail": "ל-GitHub App חסרות הרשאות נדרשות: {{list}}. אנא עדכן את הרשאות האפליקציה.",
+				"updated": "אינטגרצית GitHub עודכנה בהצלחה",
+				"updateError": "עדכון אינטגרצית GitHub נכשל",
+				"removed": "אינטגרצית GitHub הוסרה בהצלחה",
+				"removeError": "הסרת אינטגרצית GitHub נכשלה",
+				"issuesImported": "הנושאים יובאו בהצלחה",
+				"importError": "ייבוא הנושאים נכשל",
+				"commentOnEnabled": "Kaneo יגיב קישור למשימה על נושאים חדשים",
+				"commentOnDisabled": "תגובות קישור למשימה על נושאים חדשים מושבתות",
+				"settingsUpdateError": "עדכון אינטגרצית GitHub נכשל"
+			},
+			"connectionStatus": "סטטוס החיבור",
+			"connectedActive": "המאגר מחובר ופעיל",
+			"notConnectedHint": "לא מחובר מאגר",
+			"badgeConnected": "מחובר",
+			"badgeNotConnected": "לא מחובר",
+			"repository": "מאגר",
+			"repositoryHint": "מאגר GitHub מחובר",
+			"commentTaskLinkTitle": "הוסף קישור Kaneo על נושאים חדשים",
+			"commentTaskLinkHint": "כאשר מופעל, Kaneo מפרסם תגובה על כל נושא GitHub חדש עם קישור למשימה.",
+			"appStatusTitle": "סטטוס GitHub App",
+			"appStatusHint": "סטטוס התקנה והרשאות",
+			"updatePermissions": "עדכון הרשאות",
+			"installGithubApp": "התקנת GitHub App",
+			"statusProperlyConfigured": "מוגדר כראוי",
+			"statusMissingPermissions": "חסרות הרשאות",
+			"statusNotInstalled": "לא מותקן",
+			"ownerLabel": "בעל המאגר",
+			"ownerHint": "שם משתמש או ארגון ב-GitHub",
+			"ownerPlaceholder": "למשל. octocat",
+			"repoNameLabel": "שם המאגר",
+			"repoNameHint": "שם המאגר",
+			"repoNamePlaceholder": "למשל. my-project",
+			"actionsTitle": "פעולות",
+			"actionsHint": "נהל את החיבור למאגר שלך",
+			"browse": "עיון",
+			"verify": "אימות",
+			"update": "עדכון",
+			"connect": "חיבור",
+			"disconnect": "ניתוק",
+			"missingPermissionsLabel": "חסרות הרשאות:",
+			"importSectionTitle": "ייבוא נושאי GitHub",
+			"importSectionHint": "ייבא נושאים קיימים ממאגר ה-GitHub שלך כמשימות",
+			"importing": "מייבא...",
+			"importIssues": "ייבוא נושאים",
+			"importDisabledHint": "השלם את הגדרת המאגר למעלה כדי לאפשר ייבוא"
+		},
+		"giteaIntegration": {
+			"validation": {
+				"baseUrlRequired": "נדרשת כתובת הבסיס של Gitea",
+				"baseUrlInvalid": "הזן URL תקין (למשל https://gitea.example.com)",
+				"ownerRequired": "בעל המאגר נדרש",
+				"ownerInvalid": "פורמט בעל מאגר לא תקין",
+				"nameRequired": "שם המאגר נדרש",
+				"nameInvalid": "פורמט שם מאגר לא תקין"
+			},
+			"toast": {
+				"verifyOk": "אסימון Gitea יכול לגשת למאגר זה",
+				"verifyWarning": "בדוק הרשאות אסימון או גישה למאגר",
+				"repoNotFound": "המאגר לא נמצא או לא נגיש",
+				"redirected": "כתובת ה-Gitea הופנתה (בדרך כלל ל-HTTPS). השתמש ב-URL הסופי ישירות.",
+				"notGiteaInstance": "ה-URL לא מצביע על התקנת Gitea",
+				"verifyError": "אימות הגישה ל-Gitea נכשל",
+				"tokenRequired": "נדרש אסימון גישה אישי",
+				"tokenRequiredVerify": "הזן אסימון כדי לאמת",
+				"verifyFirst": "אימות הגישה נכשל. בדוק URL, אסימון ומאגר",
+				"updated": "אינטגרצית Gitea נשמרה",
+				"updateError": "שמירת אינטגרצית Gitea נכשלה",
+				"removed": "אינטגרצית Gitea הוסרה",
+				"removeError": "הסרת אינטגרצית Gitea נכשלה",
+				"issuesImported": "הנושאים יובאו בהצלחה",
+				"importError": "ייבוא הנושאים נכשל",
+				"commentOnEnabled": "Kaneo יגיע קישור למשימה על נושאים חדשים",
+				"commentOnDisabled": "הערות קישור למשימה על נושאים חדשים כבויות",
+				"settingsUpdateError": "עדכון אינטגרצית Gitea נכשל",
+				"secretCopied": "הועתק",
+				"unableToCopySecret": "לא ניתן להעתיק את הסוד"
+			},
+			"connectionStatus": "סטטוס חיבור",
+			"connectedActive": "המאגר מחובר ופעיל",
+			"notConnectedHint": "לא מחובר מאגר Gitea",
+			"badgeConnected": "מחובר",
+			"badgeNotConnected": "לא מחובר",
+			"repository": "מאגר",
+			"repositoryHint": "מאגר Gitea מקושר",
+			"commentTaskLinkTitle": "הוסף קישור Kaneo על נושאים חדשים",
+			"commentTaskLinkHint": "כאשר מופעל, Kaneo מפרסם תגובה על כל נושא חדש עם קישור למשימה.",
+			"webhookTitle": "Webhook",
+			"webhookHint": "במאגר Gitea שלך, הוסף webhook עם ה-URL והסוד הזה. אפשר דחיפה, בקשת משיכה, נושאים, תגובות של נושאים ויצירה (לתגיות).",
+			"importSectionHint": "ייבא נושאים פתוחים ובקשות משיכה מהמאגר",
+			"webhookSecretLabel": "סוד (חייב להתאים לסוד ה-webhook ב-Gitea)",
+			"baseUrlLabel": "URL של Gitea",
+			"baseUrlHint": "כתובת הבסיס של התקנת Gitea שלך",
+			"tokenLabel": "אסימון גישה אישי",
+			"tokenHint": "אסימון עם גישה למאגר ולנושאים",
+			"tokenPlaceholder": "הדבק אסימון",
+			"tokenPlaceholderUpdate": "הדבק אסימון חדש לשם סיבוב",
+			"currentToken": "שמור",
+			"ownerLabel": "בעלים",
+			"ownerHint": "שם משתמש או ארגון",
+			"repoNameLabel": "שם המאגר",
+			"repoNameHint": "שם המאגר בלבד (ללא בעלים)",
+			"actionsTitle": "פעולות",
+			"actionsHint": "אמת גישה והתחבר",
+			"browse": "עיון",
+			"verify": "אימות",
+			"update": "עדכון",
+			"connect": "חיבור",
+			"disconnect": "ניתוק",
+			"importSectionTitle": "ייבוא נושאי Gitea",
+			"importing": "מייבא...",
+			"importIssues": "ייבוא נושאים",
+			"importDisabledHint": "אמת את המאגר למעלה כדי לאפשר ייבוא",
+			"browseModalTitle": "המאגרים שלך",
+			"browseModalHint": "מאגרים שהאסימון שלך יכול לגשת אליהם",
+			"searchRepos": "חיפוש...",
+			"browseNeedsCredentials": "הזן URL של Gitea ואסימון כדי לעיין",
+			"loadingRepos": "טוען מאגרים...",
+			"retry": "נסה שוב",
+			"webhookShow": "הצגה",
+			"webhookHide": "הסתרה",
+			"webhookCopy": "העתקה"
+		},
+		"repositoryBrowser": {
+			"title": "בחירת מאגר",
+			"description": "בחר מאגר שבו GitHub App מותקן כדי לאפשר סנכרון נושאים.",
+			"searchPlaceholder": "חיפוש מאגרים...",
+			"loadError": "טעינת המאגרים נכשלה",
+			"tryAgain": "נסה שוב",
+			"emptyTitle": "לא נמצאו מאגרים",
+			"emptyHint": "התקן את GitHub App על המאגרים שלך כדי לראות אותם כאן.",
+			"installGithubApp": "התקנת GitHub App",
+			"noSearchMatchTitle": "אין מאגרים תואמים לחיפוש שלך",
+			"noSearchMatchHint": "נסה לשנות את מונחי החיפוש או נקה את החיפוש כדי לראות את כל המאגרים.",
+			"footerSummary": "{{repoCount}} מאגרים על פני {{installationCount}} התקנות",
+			"manageInstallations": "ניהול התקנות",
+			"updatedPrefix": "עודכן",
+			"relativeJustNow": "עכשיו",
+			"relativeMinutesAgo": "לפני {{count}} דק'",
+			"relativeHoursAgo": "לפני {{count}} שע'",
+			"relativeDaysAgo": "לפני {{count}} ימים"
+		},
+		"slackIntegration": {
+			"validation": {
+				"webhookInvalid": "הזן URL תקף של Slack webhook"
+			},
+			"toast": {
+				"saved": "אינטגרצית Slack נשמרה בהצלחה",
+				"saveError": "שמירת אינטגרצית Slack נכשלה",
+				"enabled": "התראות Slack הופעלו",
+				"disabled": "התראות Slack הושהו",
+				"updateError": "עדכון אינטגרצית Slack נכשל",
+				"removed": "אינטגרצית Slack הוסרה בהצלחה",
+				"removeError": "הסרת אינטגרצית Slack נכשלה"
+			},
+			"connectionTitle": "חיבור webhook של Slack",
+			"connectionHint": "הדבק URL של Slack incoming webhook ובחר אילו אירועי משימות ישלחו.",
+			"connected": "מחובר",
+			"paused": "מושהה",
+			"webhookLabel": "URL של incoming webhook",
+			"webhookPlaceholder": "https://hooks.slack.com/services/...",
+			"webhookHint": "צור Incoming Webhook ב-Slack והדבק את ה-URL שנוצר כאן.",
+			"channelLabel": "שם הערוץ",
+			"channelPlaceholder": "#team-updates",
+			"channelHint": "תווית אופציונאלית לעיון שלך. Slack שולט בערוץ היעד בפועל מהגדרת ה-webhook.",
+			"eventsTitle": "התראות אירועים",
+			"eventsHint": "בחר אילו שינויים בפרויקט ישלחו ל-Slack.",
+			"events": {
+				"taskCreated": "משימות חדשות",
+				"taskStatusChanged": "שינויי סטטוס",
+				"taskPriorityChanged": "שינויי דחיפות",
+				"taskTitleChanged": "שינויי כותרת",
+				"taskDescriptionChanged": "שינויי תיאור",
+				"taskCommentCreated": "תגובות חדשות"
+			},
+			"connect": "חיבור Slack",
+			"saveChanges": "שמירת שינויים",
+			"update": "עדכון Slack",
+			"disconnect": "ניתוק"
+		},
+		"discordIntegration": {
+			"validation": {
+				"webhookInvalid": "הזן URL תקף של Discord webhook"
+			},
+			"toast": {
+				"saved": "אינטגרצית Discord נשמרה בהצלחה",
+				"saveError": "שמירת אינטגרצית Discord נכשלה",
+				"enabled": "התראות Discord הופעלו",
+				"disabled": "התראות Discord הושהו",
+				"updateError": "עדכון אינטגרצית Discord נכשל",
+				"removed": "אינטגרצית Discord הוסרה בהצלחה",
+				"removeError": "הסרת אינטגרצית Discord נכשלה"
+			},
+			"connectionTitle": "חיבור webhook של Discord",
+			"connectionHint": "הדבק URL של Discord webhook ובחר אילו אירועי משימות ישלחו.",
+			"connected": "מחובר",
+			"paused": "מושהה",
+			"webhookLabel": "URL של webhook",
+			"webhookPlaceholder": "https://discord.com/api/webhooks/...",
+			"webhookHint": "צור webhook בערוץ Discord והדבק את ה-URL שנוצר כאן.",
+			"channelLabel": "שם הערוץ",
+			"channelPlaceholder": "#team-updates",
+			"channelHint": "תווית אופציונלית לעיון שלך. Discord שולט בערוץ היעד בפועל מההקרת ה־webhook.",
+			"eventsTitle": "התראות אירועים",
+			"eventsHint": "בחר אילו שינויים בפרויקט יפורסמו ל-Discord.",
+			"events": {
+				"taskCreated": "משימות חדשות",
+				"taskStatusChanged": "שינויי סטטוס",
+				"taskPriorityChanged": "שינויי דחיפות",
+				"taskTitleChanged": "שינויי כותרת",
+				"taskDescriptionChanged": "שינויי תיאור",
+				"taskCommentCreated": "תגובות חדשות"
+			},
+			"connect": "חיבור Discord",
+			"saveChanges": "שמירת שינויים",
+			"update": "עדכון Discord",
+			"disconnect": "ניתוק"
+		},
+		"genericWebhookIntegration": {
+			"validation": {
+				"webhookInvalid": "הזן URL תקף של webhook"
+			},
+			"toast": {
+				"saved": "אינטגרציית ה-webhook הכללית נשמרה בהצלחה",
+				"saveError": "שמירת אינטגרציית ה-webhook הכללית נכשלה",
+				"enabled": "התראות ה-webhook הכלליות הופעלו",
+				"disabled": "התראות ה-webhook הכלליות הושהתו",
+				"updateError": "עדכון אינטגרציית ה-webhook הכללית נכשל",
+				"removed": "אינטגרציית ה-webhook הכללית הוסרה בהצלחה",
+				"removeError": "הסרת אינטגרציית ה-webhook הכללית נכשלה"
+			},
+			"connectionTitle": "חיבור webhook יוצא",
+			"connectionHint": "שלח אירועי משימות אל היעד שלך כפורמט JSON. כותרת X-Kaneo-Signature חתומה כלולה כאשר מוגדר תוכן סוד.",
+			"connected": "מחובר",
+			"paused": "מושהה",
+			"webhookLabel": "כתובת היעד",
+			"webhookPlaceholder": "https://example.com/webhooks/kaneo",
+			"webhookHint": "Kaneo שולח בקשות POST עם תוכן JSON עבור כל אירוע פעיל.",
+			"secretLabel": "סוד חתימה",
+			"secretPlaceholder": "סוד משותף אופציונלי",
+			"secretHint": "אופציונלי. אם מסופק, Kaneo חותם את גוף הבקשה ושולח את ה-hex digest בכותרת X-Kaneo-Signature.",
+			"secretHintConfigured": "סוד חתימה כבר מוגדר ({{secret}}). הזן חדש להחליפו.",
+			"eventsTitle": "התראות אירועים",
+			"eventsHint": "בחר אילו שינוייים בפרויקט יפעילו את ה־webhooks היוצאים.",
+			"events": {
+				"taskCreated": "משימות חדשות",
+				"taskStatusChanged": "שינויי סטטוס",
+				"taskPriorityChanged": "שינויי דחיפות",
+				"taskTitleChanged": "שינויי כותרת",
+				"taskDescriptionChanged": "שינויי תיאור",
+				"taskCommentCreated": "תגובות חדשות",
+				"taskDeleted": "משימה נמחקה",
+				"taskMoved": "משימה הועברה",
+				"taskDueDateChanged": "תאריך היעד שונה",
+				"taskAssigneeChanged": "האחראי שונה",
+				"taskUnassigned": "משימה ללא אחראי",
+				"dueDateReminder": "תזכורות תאריך יעד"
+			},
+			"connect": "חיבור webhook",
+			"saveChanges": "שמירת שינויים",
+			"disconnect": "ניתוק",
+			"reminderLeadTimeLabel": "שלח את ה-webhook שעות רבות זו לפני"
+		},
+		"telegramIntegration": {
+			"validation": {
+				"botTokenInvalid": "הזן אסימון בוט תקף של Telegram",
+				"chatIdRequired": "מזהה הצ'אט הוא חובה",
+				"threadIdInvalid": "הזן מזהה נושא תקף של Telegram"
+			},
+			"toast": {
+				"saved": "אינטגרצית Telegram נשמרה בהצלחה",
+				"saveError": "שמירת אינטגרצית Telegram נכשלה",
+				"enabled": "התראות Telegram הופעלו",
+				"disabled": "התראות Telegram הושמו",
+				"updateError": "עדכון אינטגרצית Telegram נכשל",
+				"removed": "אינטגרצית Telegram הוסרה בהצלחה",
+				"removeError": "הסרת אינטגרצית Telegram נכשלה"
+			},
+			"connectionTitle": "חיבור בוט Telegram",
+			"connectionHint": "השתמש באסימון בוט Telegram ומזהה צ'אט כדי לשלוח עדכוני משימות של הפרויקט לצ'אט או נושא.",
+			"connected": "מחובר",
+			"paused": "מושהה",
+			"botTokenLabel": "אסימון בוט",
+			"botTokenPlaceholder": "123456789:AAExampleBotToken",
+			"botTokenHint": "צור בוט עם BotFather והדבק את האסימון שלו כאן.",
+			"botTokenHintConfigured": "אסימון בוט כבר מוגדר ({{token}}). הזן חדש להחליפו.",
+			"chatIdLabel": "מזהה צ'אט",
+			"chatIdPlaceholder": "-1001234567890 או @team_updates",
+			"chatIdHint": "הזן את מזהה הצ'אט של Telegram או את שם המשתמש של הערוץ אליו יישלחו העדכונים.",
+			"threadIdLabel": "מזהה נושא",
+			"threadIdPlaceholder": "מזהה נושא אופציונלי",
+			"threadIdHint": "אופציונלי. השתמש בזה עבור נושאים בפורום בתוך קבוצות Telegram.",
+			"chatLabelLabel": "תווית צ'אט",
+			"chatLabelPlaceholder": "עדכוני הנדסה",
+			"chatLabelHint": "תווית אופציונלית או כזו שלך בתוך Kaneo.",
+			"eventsTitle": "התראות אירועים",
+			"eventsHint": "בחר אילו שינויים בפרויקט יפורסמו ל-Telegram.",
+			"events": {
+				"taskCreated": "משימות חדשות",
+				"taskStatusChanged": "שינויי סטטוס",
+				"taskPriorityChanged": "שינויי דחיפות",
+				"taskTitleChanged": "שינויי כותרת",
+				"taskDescriptionChanged": "שינויי תיאור",
+				"taskCommentCreated": "תגובות חדשות"
+			},
+			"connect": "חיבור Telegram",
+			"saveChanges": "שמירת שינויים",
+			"disconnect": "ניתוק"
+		}
+	},
+	"navigation": {
+		"commandPalette": {
+			"suggestions": "הצעות",
+			"commands": "פקודות",
+			"projects": "פרויקטים",
+			"search": "חיפוש",
+			"members": "חברים",
+			"createTask": "יצירת משימה",
+			"createProject": "יצירת פרויקט",
+			"createWorkspace": "יצירת סביבת עבודה",
+			"lightTheme": "ערכת הנושא הבהירה",
+			"darkTheme": "ערכת הנושא הכהה",
+			"systemTheme": "ערכת נושא מערכת",
+			"keyboardShortcuts": "קיצורי מקלדת",
+			"inputPlaceholder": "חיפוש אפליקציות ופקודות...",
+			"empty": "לא נמצאו תוצאות.",
+			"footer": {
+				"navigate": "ניווט",
+				"open": "פתיחה",
+				"close": "סגירה"
+			}
+		},
+		"notifications": "התראות",
+		"sidebar": {
+			"overview": "סקירה",
+			"projects": "פרויקטים",
+			"members": "חברים",
+			"invitations": "הזמנות",
+			"more": "עוד",
+			"backToBoard": "חזרה ללוח"
+		},
+		"projectList": {
+			"viewProject": "צפייה בפרויקט",
+			"shareProject": "שיתוף פרויקט",
+			"projectSettings": "הגדרות הפרויקט",
+			"linkCopied": "קישור הפרויקט הועתק ללוח",
+			"addProject": "הוסף פרויקט",
+			"deleteConfirmTitle": "למחוק את הפרויקט?",
+			"deleteConfirmDescription": "פעולה זו מסירה לצמיתות את הפרויקט וכל הנתונים שלו. לא ניתן לבטל פעולה זו.",
+			"deletedToast": "הפרויקט נמחק",
+			"deleteProject": "מחיקת פרויקט"
+		},
+		"search": {
+			"inputPlaceholder": "חיפוש משימות, פרויקטים, תגובות...",
+			"minCharsHint": "הקלד לפחות 3 תווים כדי לחפש",
+			"groups": {
+				"task": "משימות",
+				"project": "פרויקטים",
+				"workspace": "סביבות עבודה",
+				"comment": "תגובות",
+				"activity": "פעילויות",
+				"fallback": "תוצאות"
+			}
+		},
+		"settingsLayout": {
+			"toggleSidebar": "החלפת סרגל הצד",
+			"back": "אחורה"
+		},
+		"userMenu": {
+			"signedOutSuccess": "יצאת בהצלחה",
+			"signOutFailed": "יציאה נכשלה",
+			"unnamedUser": "משתמש",
+			"settings": "הגדרות",
+			"signingOut": "יוצא...",
+			"logOut": "התנתקות"
+		},
+		"workspaceSwitcher": {
+			"workspaces": "סביבות עבודה",
+			"switching": "מחליף...",
+			"addWorkspace": "הוספת סביבת עבודה",
+			"selectWorkspace": "בחירת סביבת עבודה"
+		},
+		"page": {
+			"projectsTitle": "פרויקטים",
+			"settingsTitle": "הגדרות",
+			"backToWorkspace": "חזרה לסביבת העבודה",
+			"settingsWorkspaceTab": "סביבת עבודה"
+		},
+		"projectSettings": {
+			"projectLabel": "פרויקט"
+		},
+		"keyboardShortcuts": {
+			"title": "קיצורי מקלדת",
+			"subtitle": "האץ את העבודה שלך עם קיצורי מקלדת",
+			"searchPlaceholder": "חיפוש קיצורים...",
+			"footer": "לחץ על <kbd>Escape</kbd> לסגירה",
+			"categories": {
+				"general": "כללי",
+				"create": "יצירה",
+				"views": "תצוגות",
+				"navigation": "ניווט",
+				"quickSelect": "בחירה מהירה (בחלונות קופצים)"
+			},
+			"items": {
+				"openCommandPalette": "פתיחת לוח פקודות",
+				"globalSearch": "חיפוש גלובלי",
+				"toggleSidebar": "החלפת סרגל צד",
+				"showShortcuts": "הצגת קיצורי מקלדת",
+				"closeModal": "סגירת חלונית/חלון",
+				"createTask": "יצירת משימה",
+				"createProject": "יצירת פרויקט",
+				"createWorkspace": "יצירת סביבת עבודה",
+				"boardView": "מעבר לתצוגת לוח",
+				"listView": "מעבר לתצוגת רשימה",
+				"backlogView": "מעבר לתצוגת backlog",
+				"nextTask": "המשימה הבאה",
+				"prevTask": "המשימה הקודמת",
+				"openTask": "פתיחת המשימה הנבחרת",
+				"quickSelectNumber": "בחירת אופציה לפי מספר"
+			}
+		}
+	},
+	"notifications": {
+		"title": "התראות",
+		"newCount_one": "{{count}} חדשה",
+		"newCount_other": "{{count}} חדשות",
+		"emptyTitle": "אין עדיין התראות",
+		"emptySubtitle": "תראה כאן עדכונים ופעילות.",
+		"clearAll": "ניקוי כל ההתראות",
+		"clearDialogTitle": "לנקות את כל ההתראות?",
+		"clearDialogDescription": "פעולה זו תסיר לצמית את כל ההתראות. אינך יכול לבטל את הפעולה.",
+		"shortcuts": {
+			"open": "פתיחת התראות"
+		},
+		"reminderLeadTime": {
+			"minutes_one": "{{count}} דקה",
+			"minutes_other": "{{count}} דקות",
+			"hours_one": "{{count}} שעה",
+			"hours_other": "{{count}} שעות",
+			"days_one": "{{count}} יום",
+			"days_other": "{{count}} ימים"
+		},
+		"events": {
+			"task_created": {
+				"title": "נוצרה משימה חדשה",
+				"content": "המשימה \"{{taskTitle}}\" נוצרה"
+			},
+			"workspace_created": {
+				"title": "סביבת עבודה נוצרה",
+				"content": "סביבת העבודה \"{{workspaceName}}\" נוצרה בהצלחה"
+			},
+			"task_status_changed": {
+				"title": "סטטוס המשימה שונה",
+				"content": "המשימה \"{{taskTitle}}\" שינתה סטטוס מ\"{{oldStatus}}\" ל\"{{newStatus}}\""
+			},
+			"task_assignee_changed": {
+				"title": "משימה הוקצתה לך",
+				"content": "הוקצתה לך המשימה: {{taskTitle}}"
+			},
+			"task_mention": {
+				"title": "{{mentionerName}} הזכיר אותך",
+				"content": "{{mentionerName}} הזכיר אותך ב: {{taskTitle}}"
+			},
+			"task_comment": {
+				"title": "{{commenterName}} הגיב על המשימה שלך",
+				"content": "תגובה חדשה על {{taskTitle}}: {{commentPreview}}"
+			},
+			"due_date_reminder": {
+				"title": "המשימה עומדת לפוג",
+				"content": "{{taskTitle}} אמורה להסתיים עוד {{leadTime}}"
+			},
+			"task_overdue": {
+				"title": "המשימה באיחור",
+				"content": "{{taskTitle}} עברה את תאריך היעד שלה"
+			},
+			"time_entry_created": {
+				"title": "מעקב זמן החל",
+				"contentWithTask": "מעקב הזמן התחיל על המשימה: {{taskTitle}}",
+				"contentWithoutTask": "מעקב הזמן התחיל על משימה"
+			}
+		}
+	},
+	"activity": {
+		"assignedToSelf": "הקצה את המשימה לעצמו",
+		"unassigned": "הסיר את ההקצאה מהמשימה",
+		"assignedTo": "הקצה את המשימה ל{{name}}",
+		"changedStatus": "שינה סטטוס מ{{from}} ל{{to}}",
+		"changedPriority": "שינה דחיפות מ{{from}} ל{{to}}",
+		"clearedDueDate": "ניקה את תאריך היעד",
+		"setDueDate": "הגדיר תאריך יעד ל{{date}}",
+		"changedDueDate": "שינה תאריך יעד מ{{from}} ל{{to}}",
+		"changedTitle": "שינה כותרת מ\"{{from}}\" ל\"{{to}}\"",
+		"moved": "העביר משימה מ\"{{from}}\" ל\"{{to}}\"",
+		"created": "יצר את המשימה הזאת",
+		"githubUser": "משתמש GitHub",
+		"comment": {
+			"github": "GitHub",
+			"viewGithubProfile": "צפייה בפרופיל GitHub",
+			"commentedOnGithub": "הגיב ב-GitHub",
+			"cannotBeEmpty": "התגובה לא יכולה להיות ריקה",
+			"mustBeLoggedInToEdit": "עליך להיות מחובר כדי לערוך תגובות",
+			"updated": "התגובה עודכנה",
+			"failedToUpdate": "עדכון התגובה נכשל",
+			"edit": "עריכת תגובה",
+			"editPlaceholder": "עריכת תגובה...",
+			"save": "שמירה",
+			"added": "התגובה נוספה",
+			"failedToAdd": "הוספת התגובה נכשלה",
+			"leavePlaceholder": "השאר תגובה...",
+			"attachFile": "צירוף קובץ",
+			"submitShortcut": "שליחת תגובה",
+			"editor": {
+				"uploadsOnlyOnSavedTasks": "העלאת קבצים זמינה רק על משימות שמורות.",
+				"uploadingFile": "מעלה קובץ...",
+				"imageUploaded": "התמונה הועלתה",
+				"fileAttached": "קובץ צורף",
+				"failedToUploadFile": "העלאת הקובץ נכשלה",
+				"enterUrl": "הזן URL",
+				"plaintext": "טקסט פשוט",
+				"autoDetect": "זיהוי אוטומטי",
+				"slashGroupText": "טקסט",
+				"slashGroupLists": "רשימות",
+				"slashGroupInsert": "הוספה",
+				"slashParagraph": "טקסט",
+				"slashHeading": "כותרת",
+				"slashBulletList": "רשימת תבליטים",
+				"slashTaskList": "רשימת משימות",
+				"slashOrderedList": "רשימה ממוקרת",
+				"slashQuote": "ציטוט",
+				"slashCodeBlock": "בלוק קוד",
+				"slashTable": "טבלה",
+				"slashFile": "קובץ",
+				"searchParagraph": "פסקת טקסט רגילה",
+				"searchHeading": "כותרת h2",
+				"searchBulletList": "רשימת תבליטים רשימה",
+				"searchTaskList": "רשימת משימות צ׳קליסט",
+				"searchOrderedList": "רשימה ממוקרת ממוספרת",
+				"searchQuote": "ציטוט הכנסה",
+				"searchCodeBlock": "שבר קוד",
+				"searchTable": "טבלת רשת",
+				"searchFile": "קובץ צרוף תמונה תמונה העלאה",
+				"embedErrorInvalidUrl": "הזן URL תקין",
+				"embedErrorYoutubeOnly": "רק קישורי YouTube ניתן להטמיע.",
+				"embedVideo": "הטמעת וידאו",
+				"keepAsLink": "שמור כקישור",
+				"hintTab": "Tab",
+				"hintEsc": "Esc",
+				"pasteUrl": "הדבק URL",
+				"asLink": "כקישור",
+				"embed": "הטמעה",
+				"noCommands": "אין פקודות",
+				"ariaCommentContent": "תוכן התגובה",
+				"ariaCommentEditor": "עורך התגובה",
+				"ariaCopyCode": "העתקת קוד",
+				"ariaCopied": "הועתק",
+				"copy": "העתקה",
+				"copied": "הועתק",
+				"dropImageToUpload": "גרור תמונה להעלאה",
+				"previewImageAlt": "תמונה מקדימה",
+				"codeLang": {
+					"bash": "Bash",
+					"csharp": "C#",
+					"cpp": "C++",
+					"css": "CSS",
+					"go": "Golang",
+					"graphql": "GraphQL",
+					"html": "HTML",
+					"json": "JSON",
+					"java": "Java",
+					"javascript": "JavaScript",
+					"markdown": "Markdown",
+					"mermaid": "Mermaid",
+					"plaintext": "טקסט פשוט",
+					"python": "Python",
+					"rust": "Rust",
+					"sql": "SQL",
+					"swift": "Swift",
+					"typescript": "TypeScript",
+					"yaml": "YAML"
+				},
+				"table": {
+					"addColumnBefore": "הוסף עמודה משמאל",
+					"addColumnAfter": "הוסף עמודה מימין",
+					"deleteColumn": "מחיקת עמודה",
+					"addRowBefore": "הוסף שורה מעל",
+					"addRowAfter": "הוסף שורה מתחת",
+					"deleteRow": "מחיקת שורה",
+					"deleteTable": "מחיקת טבלה"
+				},
+				"mermaid": {
+					"renderFailed": "לא ניתן היה להציג את דיאגרמת Mermaid"
+				}
+			}
+		}
+	},
+	"tasks": {
+		"status": {
+			"label": "סטטוס",
+			"to-do": "לעשות",
+			"in-progress": "בטיפול",
+			"in-review": "בבדיקה",
+			"done": "הושלם",
+			"archived": "בארכיון",
+			"planned": "מתוכנן"
+		},
+		"priority": {
+			"label": "דחיפות",
+			"no-priority": "ללא דחיפות",
+			"low": "נמוכה",
+			"medium": "בינונית",
+			"high": "גבוהה",
+			"urgent": "דחוף"
+		},
+		"boardSearchPlaceholder": "חיפוש נושאים...",
+		"view": {
+			"board": "לוח",
+			"list": "רשימה"
+		},
+		"common": {
+			"selectTask": "בחירת משימה",
+			"loadingTask": "טוען משימה...",
+			"taskNotFound": "המשימה לא נמצאה",
+			"taskNotFoundDescription": "המשימה שאתה מחפש אינה קיימת או נמחקה."
+		},
+		"detail": {
+			"subtaskOf": "תת-משימה של",
+			"activity": "פעילות",
+			"noActivity": "לא נמצאה פעילות",
+			"openInFullPage": "פתיחה בדף מלא",
+			"titlePlaceholder": "לחץ כדי להוסיף כותרת",
+			"addDescription": "הוספת תיאור...",
+			"editor": {
+				"ariaLabel": "עורך תיאור המשימה",
+				"placeholder": "כתוב תיאור...",
+				"previewImage": "תמונה מקדימה",
+				"enterUrl": "הזן URL",
+				"autoDetect": "זיהוי אוטומטי",
+				"copyCode": "העתקת קוד",
+				"copy": "העתקה",
+				"copied": "הועתק",
+				"attachFile": "צירוף קובץ",
+				"dropToUpload": "גרור תמונה להעלאה",
+				"checkbox": {
+					"markIncomplete": "סמן את המשימה כלא הושלמה",
+					"markComplete": "סמן את המשימה כהושלמה"
+				},
+				"upload": {
+					"loading": "מעלה קובץ...",
+					"failed": "העלאת הקובץ נכשלה",
+					"imageSuccess": "התמונה הועלתה",
+					"fileSuccess": "קובץ צורף"
+				},
+				"slash": {
+					"groups": {
+						"text": "טקסט",
+						"lists": "רשימות",
+						"insert": "הוספה"
+					},
+					"empty": "אין פקודות",
+					"commands": {
+						"paragraph": "טקסט",
+						"heading-2": "כותרת",
+						"bullet-list": "רשימת תבליטים",
+						"task-list": "רשימת משימות",
+						"ordered-list": "רשימה ממוקרת",
+						"blockquote": "ציטוט",
+						"code-block": "בלוק קוד",
+						"table": "טבלה",
+						"file": "קובץ"
+					}
+				},
+				"languages": {
+					"bash": "Bash",
+					"csharp": "C#",
+					"cpp": "C++",
+					"css": "CSS",
+					"clojure": "Clojure",
+					"cypher": "Cypher",
+					"dart": "Dart",
+					"diff": "Diff",
+					"elixir": "Elixir",
+					"excel": "Excel",
+					"go": "Golang",
+					"graphql": "GraphQL",
+					"html": "HTML",
+					"haskell": "Haskell",
+					"json": "JSON",
+					"java": "Java",
+					"javascript": "JavaScript",
+					"kotlin": "Kotlin",
+					"makefile": "Makefile",
+					"markdown": "Markdown",
+					"mermaid": "Mermaid",
+					"ocaml": "OCaml",
+					"php": "PHP",
+					"perl": "Perl",
+					"plaintext": "טקסט פשוט",
+					"python": "Python",
+					"r": "R",
+					"reasonml": "ReasonML",
+					"ruby": "Ruby",
+					"rust": "Rust",
+					"sql": "SQL",
+					"swift": "Swift",
+					"toml": "TOML",
+					"terraform": "Terraform",
+					"typescript": "TypeScript",
+					"xml": "XML",
+					"yaml": "YAML"
+				},
+				"embed": {
+					"choice": {
+						"embedVideo": "הטמעת וידאו",
+						"keepAsLink": "שמור כקישור"
+					},
+					"inputPlaceholder": "הדבק URL",
+					"embeddedContent": "תוכן מוטמע",
+					"asLink": "כקישור",
+					"submit": "הטמעה",
+					"errors": {
+						"invalidUrl": "הזן URL תקין",
+						"onlyYoutube": "רק קישורי YouTube ניתן להטמיע."
+					},
+					"onlyYoutubeInline": "רק קישורי YouTube ניתן להטמיע. השתמש במצב קישור במקום."
+				},
+				"mermaid": {
+					"renderFailed": "לא ניתן היה להציג את דיאגרמת Mermaid"
+				}
+			}
+		},
+		"entity": {
+			"task": "משימה"
+		},
+		"relations": {
+			"title": "קשרים",
+			"tasksInProject": "משימות בפרויקט",
+			"linkError": "קישור המשימה נכשל",
+			"empty": "אין משימות קשורות",
+			"searchPlaceholder": "חיפוש משימות לקישור...",
+			"noTasksFound": "לא נמצאו משימות",
+			"openTask": "פתיחת משימה",
+			"removeRelation": "הסרת קשר",
+			"related": "קשורה",
+			"blocks": "חוסמת",
+			"selectTask": "בחירת משימה לקישור",
+			"types": {
+				"blocks": "חוסמת",
+				"blocked_by": "חסומה על ידי",
+				"related": "קשורה ל"
+			}
+		},
+		"subtasks": {
+			"title": "תת-משימות",
+			"inputPlaceholder": "כותרת תת-משימה...",
+			"addAction": "הוספה",
+			"empty": "אין עדיין תת-משימות",
+			"createError": "יצירת תת-המשימה נכשלה",
+			"deleteSuccess": "המשימה נמחקה בהצלחה",
+			"deleteError": "מחיקת המשימה נכשלה",
+			"deleteDialogTitle": "למחוק את המשימה?",
+			"deleteDialogDescription": "פעולה זו תסיר לצמית את המשימה וכל הנתונים שלה. לא ניתן לבטל פעולה זו.",
+			"deleteAction": "מחיקת משימה",
+			"completeAria": "סמן תת-משימה כהושלמה"
+		},
+		"properties": {
+			"title": "מאפיינים",
+			"labels": "תגים",
+			"copyTaskLink": "העתקת קישור משימה",
+			"copyTaskBranch": "העתקת branch של משימה",
+			"start": "התחלה",
+			"startDate": "תאריך התחלה",
+			"noDate": "אין תאריך"
+		},
+		"move": {
+			"title": "העברת משימה",
+			"projectLabel": "פרויקט יעד",
+			"projectPlaceholder": "בחירת פרויקט",
+			"statusLabel": "סטטוס יעד",
+			"statusHintKeep": "שטת העבודה של הפרויקט הזה כבר תומך בסטטוס הנוכחי.",
+			"statusHintAdjust": "בחר את הסטטוס לשימוש בפרויקט היעד.",
+			"action": "העברת משימה",
+			"success": "המשימה הועברה בהצלחה",
+			"error": "העברת המשימה נכשלה"
+		},
+		"popover": {
+			"assignee": {
+				"unassigned": "לא משויך",
+				"updateError": "עדכון הצד של המשימה נכשל"
+			},
+			"status": {
+				"updateError": "עדכון סטטוס המשימה נכשל"
+			},
+			"priority": {
+				"updateError": "עדכון דחיפות המשימה נכשל"
+			},
+			"dueDate": {
+				"updateSuccess": "תאריך היעד של המשימה עודכן בהצלחה",
+				"updateError": "עדכון תאריך היעד של המשימה נכשל",
+				"clear": "ניקוי תאריך"
+			},
+			"startDate": {
+				"updateSuccess": "תאריך ההתחלה של המשימה עודכן בהצלחה",
+				"updateError": "עדכון תאריך ההתחלה של המשימה נכשל",
+				"clear": "ניקוי תאריך ההתחלה"
+			},
+			"labels": {
+				"searchPlaceholder": "חיפוש תגים...",
+				"empty": "לא נמצאו תגים",
+				"create": "יצירת תג \"{{name}}\"",
+				"chooseColor": "בחירת צבע",
+				"addSuccess": "התג נוסף",
+				"removeSuccess": "התג הוסר",
+				"updateError": "עדכון התג נכשל",
+				"createSuccess": "התג נוצר ונוסף",
+				"createError": "יצירת התג נכשלה",
+				"colors": {
+					"stone": "אבן",
+					"slate": "צפחה",
+					"lavender": "לבנדר",
+					"sage": "ירוק מרווה",
+					"forest": "יער",
+					"amber": "ענבר",
+					"terracotta": "טרקוטה",
+					"rose": "ורד",
+					"crimson": "ארגמן"
+				}
+			}
+		},
+		"backlog": {
+			"pageTitle": "ה-backlog של {{name}}",
+			"noTasksToMove": "אין משימות מתוכננות להעברה",
+			"moveAllConfirm": "להעביר את כל {{count}} המשימות המתוכננות לעשות?",
+			"moveAllSuccess": "הועברו {{count}} משימות לעשות",
+			"plan": "תכנון",
+			"moveAllTooltip": "העבר את כל המתוכננות לעשות",
+			"moveAll": "העברת הכול",
+			"addTask": "הוספת משימה",
+			"filter": "סינון",
+			"addFilter": "הוספת מסנן...",
+			"sections": {
+				"planned": "מתוכנן",
+				"archived": "בארכיון"
+			},
+			"noTasksInSection": "אין משימות {{section}}",
+			"filters": {
+				"priority": "דחיפות: {{name}}",
+				"assignee": "ממונה: {{name}}",
+				"due": "יעד: {{date}}",
+				"label": "תג: {{name}}",
+				"dueThisWeek": "יעד השבוע",
+				"dueNextWeek": "יעד בשבוע הבא",
+				"noDueDate": "אין תאריך יעד"
+			}
+		},
+		"sort": {
+			"label": "מיון",
+			"by": "מיון לפי",
+			"direction": "כיוון",
+			"ascending": "עולה",
+			"descending": "יורד",
+			"fields": {
+				"position": "ידני (מיקום)",
+				"createdAt": "תאריך יצירה",
+				"priority": "דחיפות",
+				"dueDate": "תאריך יעד",
+				"title": "כותרת",
+				"number": "מספר משימה"
+			}
+		},
+		"boardFilters": {
+			"filterBy": "סינון לפי",
+			"allStatuses": "כל הסטטוסים",
+			"allPriorities": "כל הדחיפויות",
+			"allAssignees": "כל המשתמשים",
+			"allDueDates": "כל תאריכי היעד",
+			"allLabels": "כל התגים",
+			"selectedCount": "{{count}} נבחרו",
+			"subjects": {
+				"status": "סטטוס",
+				"priority": "דחיפות",
+				"assignee": "אחראי",
+				"dueDate": "תאריך יעד",
+				"labels": "תגים"
+			},
+			"operators": {
+				"isAnyOf": "הוא אחד מ",
+				"includeAnyOf": "כולל אחד"
+			}
+		},
+		"gantt": {
+			"pageTitle": "{{name}} — גנט",
+			"title": "ציר זמן גנט",
+			"searchPlaceholder": "חיפוש נושאים מתוזמנים...",
+			"hideTasks": "הסתרת משימות",
+			"showTasks": "הצגת משימות",
+			"noTasks": "אין משימות מתוזמנות",
+			"noTasksSubtitle": "הוסף תאריך התחלה, תאריך יעד או שניהם למשימות כדי למקבן בציר הזמן של הפרויקט.",
+			"noTasksFound": "לא נמצאו משימות",
+			"noTasksMatch": "אין משימות מתוזמנות התואמות ל\"{{query}}\"",
+			"taskHeader": "משימה",
+			"updateDatesError": "עדכון תאריכי המשימה נכשל",
+			"resizeStart": "שינוי גודל תאריך התחלה",
+			"resizeDue": "שינוי גודל תאריך יעד",
+			"taskAriaLabel": "{{title}}: פתיחה או גרירה להזזה"
+		},
+		"delete": {
+			"title": "למחוק את המשימה?",
+			"description": "פעולה זו תסיר לצמית את המשימה וכל הנתונים שלה. לא ניתן לבטל פעולה זו.",
+			"action": "מחיקת משימה",
+			"success": "המשימה נמחקה בהצלחה",
+			"error": "מחיקת המשימה נכשלה"
+		},
+		"archive": {
+			"success": "{{count}} משימות הועברו לארכיון"
+		},
+		"listView": {
+			"addTask": "הוספת משימה",
+			"archiveAllTooltip": "ארכיון כל המשימות שהושלמו",
+			"noTasks": "אין משימות"
+		},
+		"kanban": {
+			"addTask": "הוספת משימה"
+		},
+		"pr": {
+			"merged": "מוזג",
+			"draft": "טיוטא",
+			"open": "פתוח",
+			"label": "בקשת משיכה",
+			"count_one": "{{count}} PR",
+			"count_other": "{{count}} PRs"
+		},
+		"assignee": {
+			"label": "אחראי",
+			"unassigned": "לא משויך"
+		},
+		"dueDate": {
+			"label": "תאריך יעד",
+			"clear": "ניקוי תאריך",
+			"updateSuccess": "תאריך היעד של המשימה עודכן בהצלחה",
+			"updateError": "עדכון תאריך היעד של המשימה נכשל",
+			"clearSuccess": "תאריך היעד של המשימה נוקה",
+			"clearError": "ניקוי תאריך היעד נכשל"
+		},
+		"labels": {
+			"label": "תגים",
+			"empty": "אין תגים זמינים"
+		},
+		"update": {
+			"success": "המשימה עודכנה בהצלחה",
+			"error": "עדכון המשימה נכשל"
+		},
+		"contextMenu": {
+			"copyLink": "העתקת קישור",
+			"copyLinkSuccess": "קישור המשימה הועתק!"
+		},
+		"actions": {
+			"archive": "ארכיון",
+			"markAsPlanned": "סימון כמתוכנן",
+			"delete": "מחיקה..."
+		},
+		"bulk": {
+			"selectedCount": "{{count}} נבחרו",
+			"moveToBacklog": "מעבר ל-backlog",
+			"moveToBacklogSuccess": "{{count}} משימות הועברו ל-backlog",
+			"moveToBacklogError": "העברת משימות ל-backlog נכשלה",
+			"moveToBoard": "מעבר ללוח",
+			"moveToBoardSuccess": "{{count}} משימות הועברו ללוח",
+			"moveToBoardError": "העברת משימות ללוח נכשלה",
+			"delete": "מחיקת משימות",
+			"deleteConfirm": "למחוק {{count}} משימות? לא ניתן לבטל פעולה זו.",
+			"deleteSuccess": "{{count}} משימות נמחקו",
+			"deleteError": "מחיקת משימות נכשלה",
+			"archive": "ארכיון משימות",
+			"archiveSuccess": "{{count}} משימות הועברו לארכיון",
+			"archiveError": "ארכיון המשימות נכשל",
+			"updateSuccess": "{{count}} משימות עודכנו",
+			"updateError": "עדכון משימות נכשל",
+			"assignTo": "הקצאה ל",
+			"assignSuccess": "{{count}} משימות הוקצו",
+			"assignError": "הקצאת משימות נכשלה",
+			"setPriority": "הגדרת דחיפות",
+			"updatePriorityError": "עדכון הדחיפות נכשל",
+			"addLabel": "הוספת תג",
+			"addLabelSuccess": "התג נוסף ל{{count}} משימות",
+			"addLabelError": "הוספת התג נכשלה",
+			"setDueDate": "הגדרת תאריך יעד",
+			"updateDueDateError": "עדכון תאריך היעד נכשל",
+			"actions": "פעולות",
+			"searchActions": "חיפוש פעולות...",
+			"noActionsFound": "לא נמצאו פעולות.",
+			"changeStatus": "שינוי סטטוס"
+		},
+		"editor": {
+			"table": {
+				"addColumnBefore": "הוסף עמודה משמאל",
+				"addColumnAfter": "הוסף עמודה מימין",
+				"deleteColumn": "מחיקת עמודה",
+				"addRowBefore": "הוסף שורה מעל",
+				"addRowAfter": "הוסף שורה מתחת",
+				"deleteRow": "מחיקת שורה",
+				"deleteTable": "מחיקת טבלה"
+			}
+		}
+	},
+	"invitations": {
+		"email": {
+			"subject": "{{inviterName}} הזמין אותך להצטרף ל{{workspaceName}} ב-Kaneo",
+			"preview": "הוזמנת ל{{workspaceName}} ב-Kaneo",
+			"title": "הצטרפות ל{{workspaceName}}",
+			"subtitle": "{{inviterName}} ({{inviterEmail}}) הזמין אותך לשתף פעולה ב-Kaneo.",
+			"cta": "קבלת ההזמנה",
+			"sameEmail": "תוכל לקבל עם אותו דואר אלקטרוני שקיבל את ההודעה הזו.",
+			"ignore": "אם לא צפית, תוכל להתעלם בבטחה מהדואר האלקטרוני הזה.",
+			"footer": "הזמנה לסביבת עבודה ב-Kaneo"
+		},
+		"pageTitle": "הזמנות",
+		"pendingInvitations": "הזמנות ממתינות",
+		"acceptSubtitle": "קבלת הזמנות להצטרפות לסביבות עבודה",
+		"noPendingTitle": "אין הזמנות ממתינות",
+		"noPendingDescription": "אין לך ממתינות כעת הזמנות לסביבת עבודה.",
+		"continueToSetup": "המשך להגדרה",
+		"skipForNow": "דלג לעת עת",
+		"table": {
+			"workspace": "סביבת עבודה",
+			"invitedBy": "הוזמ על ידי",
+			"expires": "תפוגה"
+		},
+		"toast": {
+			"acceptError": "קבלת ההזמנה נכשלה",
+			"acceptSuccess": "ההזמנה התקבלה! ברוכ הבא לצוות.",
+			"rejectError": "דחיית ההזמנה נכשלה",
+			"rejectSuccess": "ההזמנה נדחתה"
+		}
+	},
+	"workspace": {
+		"projects": {
+			"pageTitle": "פרויקטים",
+			"createProject": "יצירת פרויקט",
+			"title": "כותרת",
+			"progress": "התקדמות",
+			"targetDate": "תאריך יעד",
+			"dueDate": "תאריך יעד",
+			"status": "סטטוס",
+			"emptyTitle": "אין עדיין פרויקטים",
+			"emptyDescription": "התחל ביצירת הפרויקט הראשון שלך.",
+			"emptyDescriptionReadOnly": "אין עדיין פרויקטים בסביבת העבודה הזאת. בקש ממנהל ליצור אחד.",
+			"projectStatus": {
+				"notStarted": "לא החל",
+				"inProgress": "בהתקדמות",
+				"complete": "הושלם"
+			},
+			"noDueDate": "אין תאריך יעד",
+			"reorderHandle": "סידור מחדש של פרויקט",
+			"reorderError": "סידור מחדש של פרויקטים נכשל"
+		},
+		"search": {
+			"pageTitle": "חיפוש",
+			"backToDashboard": "חזרה ללוח הבקרה",
+			"placeholder": "חיפוש משימות לפי כותרת או מזהה קצר (למשל. DEP-23)...",
+			"hint": "חיפוש בכל הפרויקטים בסביבת עבודה זו. השתמש במזהים קצרים כמו DEP-23 כדי למצוא משימות ספציפיות.",
+			"searching": "מחפש...",
+			"resultsFound_one": "נמצאה {{count}} תוצאה",
+			"resultsFound_other": "נמצאו {{count}} תוצאות",
+			"noResultsTitle": "לא נמצאו תוצאות",
+			"noResultsDescription": "נסה לשנות את מונחי החיפוש או לחפש משהו אחר",
+			"startTitle": "התחל בחיפוש",
+			"startDescription": "הזן מונח חיפוש כדי למצוא משימות בכל הפרויקטים",
+			"quickSearchesLabel": "חיפושים מהירים:",
+			"suggestionHighPriority": "דחיפות גבוהה",
+			"suggestionBug": "באג",
+			"suggestionFeature": "תכונה",
+			"suggestionInProgress": "בטיפול",
+			"suggestionCompleted": "הושלם"
+		},
+		"create": {
+			"pageTitle": "יצירת סביבת עבודה",
+			"heading": "יצירת סביבת עבודה חדשה",
+			"subtitle": "סביבות עבודה הן סביבות משותפות שבהן צוותים יכולים לעבוד על פרויקטים, מחזורים ונושאים.",
+			"nameLabel": "שם סביבת העבודה",
+			"namePlaceholder": "הזן את שם סביבת העבודה",
+			"descriptionLabel": "תיאור (אופציונלי)",
+			"descriptionPlaceholder": "הוסף תיאור לסביבת העבודה",
+			"required": "חובה",
+			"creating": "יוצר...",
+			"submit": "יצירת סביבת עבודה",
+			"success": "סביבת העבודה נוצרה בהצלחה",
+			"error": "יצירת סביבת העבודה נכשלה"
+		}
+	},
+	"team": {
+		"roles": {
+			"owner": "בעלים",
+			"admin": "מנהל",
+			"member": "חבר",
+			"viewer": "צופה"
+		},
+		"members": {
+			"pageTitle": "חברים",
+			"inviteMember": "הזמנת חבר",
+			"you": "אתה"
+		},
+		"invitations": {
+			"pendingBadge": "בהמתנה",
+			"expires": "תוקף {{date}}",
+			"linkLabel": "קישור הזמנה",
+			"copyLink": "העתקת קישור",
+			"linkCopied": "קישור ההזמנה הועתק",
+			"copyFailed": "לא ניתן להעתיק אוטומ. בחר את הקישור והקש Ctrl+C."
+		},
+		"inviteModal": {
+			"title": "הזמנת חבר צוות",
+			"emailLabel": "דואר אלקטרוני",
+			"emailPlaceholder": "colleague@company.com",
+			"sendInvitation": "שליחת הזמנה",
+			"success": "ההזמנה נשלחה בהצלחה",
+			"error": "הזמנת חבר צוות נכשלה",
+			"createdTitle": "ההזמנה נוצרה",
+			"shareLinkDescription": "שתף קישור זה עם {{email}} כדי שיוכל להצטרף לסביבת העבודה.",
+			"done": "סיום"
+		},
+		"membersTable": {
+			"emptyTitle": "אין עדיין חברי צוות",
+			"emptyDescription": "הזמן את חבר הצוות הראשון שלך כדי להתחיל.",
+			"columns": {
+				"name": "שם",
+				"role": "תפקיד",
+				"joined": "הצטרף",
+				"actions": "פעולות"
+			},
+			"memberRolePending": "{{role}} (ממתין)",
+			"ariaCancelInvitation": "ביטול הזמנה",
+			"ariaInvitationActions": "פעולות הזמנה",
+			"ariaRemoveMember": "הסרת חבר",
+			"removeDialogTitle": "להסיר חבר צוות?",
+			"removeDialogDescription": "האם ברצונך להסיר את {{name}} מסביבת העבודה? לא ניתן לבטל פעולה זו.",
+			"cancelDialogTitle": "לבטל את ההזמנה?",
+			"cancelDialogDescription": "האם ברצונך לבטל את ההזמנה עבור {{email}}? לא ניתן לבטל פעולה זו.",
+			"removeMember": "הסרת חבר",
+			"cancelInvitation": "ביטול הזמנה",
+			"removeSuccess": "חבר הצוות הוסר בהצלחה",
+			"removeError": "הסרת חבר צוות נכשלה",
+			"cancelInviteSuccess": "ההזמנה בוטלה בהצלחה",
+			"cancelInviteError": "ביטול ההזמנה נכשל",
+			"roleUpdateSuccess": "התפקיד עודכן",
+			"roleUpdateError": "עדכון התפקיד נכשל"
+		}
+	},
+	"publicProject": {
+		"pageTitle": "תצוגה ציבורית",
+		"badge": "ציבורי",
+		"readOnly": "לקריאה בלבד",
+		"error": {
+			"title": "הפרויקט לא נמצא",
+			"description": "הפרויקט הזה אינו קיים או שאינו נגיש ציבורית."
+		},
+		"taskCard": {
+			"viewDetailsAria": "צפייה בפרטים של משימה {{title}}"
+		},
+		"taskDetail": {
+			"labels": "תגים",
+			"externalLinks": "קישורים חיצוניים",
+			"pullRequestFallback": "בקשת משיכה",
+			"issueFallback": "נושא",
+			"prStatusMerged": "מוזג",
+			"prStatusDraft": "טרוטא",
+			"prStatusOpen": "פתוח",
+			"dueWithDate": "יעד {{date}}",
+			"created": "נוצר",
+			"dueDateLabel": "תאריך יעד"
+		},
+		"theme": {
+			"switchToLight": "מעבר למצב בהיר",
+			"switchToDark": "מעבר למצב כהה"
+		},
+		"copyUrl": {
+			"successToast": "ה-URL הועתק",
+			"errorToast": "העתקת ה-URL נכשלה",
+			"copied": "הועתק",
+			"share": "שיתוף"
+		},
+		"branding": {
+			"poweredBy": "מופעל על ידי"
+		}
+	}
+}
