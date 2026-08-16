@@ -1642,6 +1642,7 @@ input:-webkit-autofill:active {
 .dark {
   /* Linear-style deep neutral (cool charcoal), layered chrome */
   --background: #141518;
+  --border: rgba(255, 255, 255, 0.08);
   --foreground: #ecedee;
   --card: #1a1b1f;
   --card-foreground: #ecedee;
